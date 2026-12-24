@@ -1,0 +1,30 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.ruff_cache/
+.pytype/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build & packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Testing & OS
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.DS_Store
+Thumbs.db
+
+# Generated media outputs
+**/output/*.mp4
+**/output/*.wav
+**/output/*.srt
