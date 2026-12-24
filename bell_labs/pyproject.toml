@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bell-labs-video"
+version = "0.1.0"
+description = "Procedural 117s Full HD 2D vector explainer video about Bell Labs and its 7 foundational CS layers."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pycairo",
+    "PyGObject",
+]
+
+[tool.setuptools]
+packages = ["core", "scenes", "audio"]
+py-modules = ["config", "timeline", "render_audio", "render_video"]
