@@ -1,8 +1,9 @@
 # AI Videos
 
-This project contains source code for multiple videos that I generate using AI. It is a fun project for exploring AI capabilities and making use of unused quota.
+A fun project using AI to make videos on computer science topics—mostly a place to burn unused AI quota and test AI video generation. 
 
-If you use this code or videos, please give credit to the author and link back to this repository.
+If you use code from this project, please credit the author and link to this repository. If you use generated video for commercial use, please contact the author first.
 
-# License
+## License
+
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.

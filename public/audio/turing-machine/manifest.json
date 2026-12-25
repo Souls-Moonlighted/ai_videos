@@ -1,0 +1,285 @@
+{
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "-2%",
+  "beats": {
+    "S01_B01": {
+      "scene": "scene_01_hook",
+      "wav": "audio/wav/S01_B01.wav",
+      "duration": 16.296,
+      "pause_after": 0.5,
+      "text": "Right now, you are watching this video on a device executing billions of operations per second\u2014decoding video, rendering pixels, maybe even running an AI model in another tab. It feels like modern computers can do almost anything.",
+      "sha256": "82a7d5141a26c87c3bc25b803422f628da5d38f8225307154c3e5fb730e18b1f",
+      "placeholder": false
+    },
+    "S01_B02": {
+      "scene": "scene_01_hook",
+      "wav": "audio/wav/S01_B02.wav",
+      "duration": 22.728,
+      "pause_after": 0.6,
+      "text": "Yet there is a bizarre secret sitting at the foundation of computer science. Strip away the graphics cards, the silicon transistors, and every programming language ever invented\u2014and at its mathematical core, your computer is no more powerful than a ridiculous toy machine made of a pencil, a rulebook, and an infinitely long strip of paper.",
+      "sha256": "ca67fb86c1fb6c798b9c9a098d835d2fd6d0457adec7c6c329b557bfaddd812d",
+      "placeholder": false
+    },
+    "S01_B03": {
+      "scene": "scene_01_hook",
+      "wav": "audio/wav/S01_B03.wav",
+      "duration": 15.648,
+      "pause_after": 0.5,
+      "text": "That toy is the Turing machine\u2014invented in 1936 by a twenty-three-year-old Alan Turing, years before electronic computers even existed. He wasn't trying to build hardware. He was trying to answer one of the boldest questions in mathematics.",
+      "sha256": "c4611d10351acbd6fad895cee10dc98e3beeb39a18a9f9ac661525ef527da239",
+      "placeholder": false
+    },
+    "S01_B04": {
+      "scene": "scene_01_hook",
+      "wav": "audio/wav/S01_B04.wav",
+      "duration": 21.12,
+      "pause_after": 0.8,
+      "text": "David Hilbert had asked whether there exists a mechanical procedure that can decide the truth of any mathematical statement. To answer him, Turing had to define what 'computation' even means\u2014and in doing so, he discovered both the universal power of software, and an unbreakable wall that no algorithm can ever cross.",
+      "sha256": "da43541e41a92e353695b214b383819185aac2fbfc2a7458670772f3428bb140",
+      "placeholder": false
+    },
+    "S02_B01": {
+      "scene": "scene_02_turing_machine",
+      "wav": "audio/wav/S02_B01.wav",
+      "duration": 17.52,
+      "pause_after": 0.4,
+      "text": "When Turing looked at a human mathematician doing calculations\u2014back then, literally called a 'computer'\u2014he noticed they only ever did a few tiny things: look at a symbol on paper, write a new symbol, move their eyes left or right, and keep a small mental state in mind.",
+      "sha256": "30edf5c9813356c9ae631f4d2b3b2dd254e182ff1e4104c70feb28409d68e448",
+      "placeholder": false
+    },
+    "S02_B02": {
+      "scene": "scene_02_turing_machine",
+      "wav": "audio/wav/S02_B02.wav",
+      "duration": 25.056,
+      "pause_after": 0.5,
+      "text": "So he stripped the entire process down to three parts. First, an infinite tape divided into squares, each holding a single symbol\u2014say zero, one, or blank. Second, a read-write head positioned over one square at a time. And third, a finite table of rules\u2014the machine's brain\u2014telling it what to do based on its current state and the symbol it sees.",
+      "sha256": "b36138a3942955a9d321e0d77ff86fcec9c3685443c9a1ffbcdf4fa95e62df9f",
+      "placeholder": false
+    },
+    "S02_B03": {
+      "scene": "scene_02_turing_machine",
+      "wav": "audio/wav/S02_B03.wav",
+      "duration": 15.84,
+      "pause_after": 0.5,
+      "text": "Each rule has the exact same shape: if you are in this state and read this symbol, write a new symbol, step one square left or right, and switch to a new state. And there is one special state called HALT\u2014when the machine enters it, the computation is done.",
+      "sha256": "c0bdba6f506d96ba8364eac3569f81877a953aada58b14ce605e83fa0f5cec5f",
+      "placeholder": false
+    },
+    "S02_B04": {
+      "scene": "scene_02_turing_machine",
+      "wav": "audio/wav/S02_B04.wav",
+      "duration": 12.216,
+      "pause_after": 0.4,
+      "text": "Let's watch one actually run. Suppose we want a machine that adds one to any binary number on the tape\u2014for instance, turning 1011, which is eleven, into 1100, which is twelve.",
+      "sha256": "d0904cf8141b4f5e59cfb54865fa107e84f4213a07e9523b8fff1666a5d70f4b",
+      "placeholder": false
+    },
+    "S02_B05": {
+      "scene": "scene_02_turing_machine",
+      "wav": "audio/wav/S02_B05.wav",
+      "duration": 25.704,
+      "pause_after": 0.6,
+      "text": "First, in state SCAN_RIGHT, the machine simply walks rightward over every zero and one until it hits a blank space at the end of the number. Then it steps one square left and switches into CARRY mode. Now it flips every 1 it sees into a 0 and keeps moving left\u2014propagating the carry\u2014until it finally encounters a 0, flips it to 1, and halts.",
+      "sha256": "ab15e054ec3049bec02a24ae83b48a2631ef395aa0c749010fa8e8af8f7276a1",
+      "placeholder": false
+    },
+    "S02_B06": {
+      "scene": "scene_02_turing_machine",
+      "wav": "audio/wav/S02_B06.wav",
+      "duration": 19.56,
+      "pause_after": 0.7,
+      "text": "That looked almost embarrassingly simple. Just two states and a handful of rules. You might assume that to do anything harder\u2014sorting a database, rendering 3D graphics, or training a neural network\u2014you would need a radically different kind of machine. Instead, Turing made a leap that invented modern software.",
+      "sha256": "3117208055b88b7aad4402e80d813ecf0a48d60822aaafc1705e9e3ed9115d44",
+      "placeholder": false
+    },
+    "S03_B01": {
+      "scene": "scene_03_universal_machine",
+      "wav": "audio/wav/S03_B01.wav",
+      "duration": 14.64,
+      "pause_after": 0.5,
+      "text": "Notice one awkward limitation of our binary adder: its rules are hard-wired. If you want to multiply numbers instead, you have to build a brand-new machine. Want to sort a list? Another machine. One fixed device per task.",
+      "sha256": "7fd131093246b8486c0aeaf87d37a5417c16f000497ed91cb8a9961b1cc63a13",
+      "placeholder": false
+    },
+    "S03_B02": {
+      "scene": "scene_03_universal_machine",
+      "wav": "audio/wav/S03_B02.wav",
+      "duration": 16.152,
+      "pause_after": 0.5,
+      "text": "Then Turing asked a transformative question: a machine's rule table is just finite text\u2014so why not encode the entire blueprint of any machine M as a string of zeros and ones, and write it directly onto the tape right next to its input?",
+      "sha256": "ec93c92b8998a9c406137d956be431dbbffd6a562fd3ee0a6867d2330e332668",
+      "placeholder": false
+    },
+    "S03_B03": {
+      "scene": "scene_03_universal_machine",
+      "wav": "audio/wav/S03_B03.wav",
+      "duration": 14.208,
+      "pause_after": 0.5,
+      "text": "Then you only ever need one fixed machine\u2014the Universal Turing Machine. It reads the encoded rules of M from the tape, simulates what machine M would do on input x step by step, and produces the exact same result.",
+      "sha256": "a3b957b3d0e953fbc40d821adde62abfb56d47963ed06dc3fb60f386a771fd47",
+      "placeholder": false
+    },
+    "S03_B04": {
+      "scene": "scene_03_universal_machine",
+      "wav": "audio/wav/S03_B04.wav",
+      "duration": 14.592,
+      "pause_after": 0.8,
+      "text": "Look closely at what just happened: programs became data. You no longer rewire a machine to change its behavior\u2014you just load a different file into memory. That is the exact blueprint of every stored-program computer on Earth.",
+      "sha256": "f0d78e7ea534f59cb8a8e4bda12d5a416758b9338e471e2b64071ce85052370f",
+      "placeholder": false
+    },
+    "S04_B01": {
+      "scene": "scene_04_turing_completeness",
+      "wav": "audio/wav/S04_B01.wav",
+      "duration": 16.416,
+      "pause_after": 0.5,
+      "text": "Once you have universality, a wild idea follows. If another computing system\u2014a programming language, a circuit, or even a board game\u2014can simulate any Turing machine given enough time and memory, we call that system Turing complete.",
+      "sha256": "a15d40c527ec95ceb44af865210dab0c5b1456f5c0826ead95cfaf0c8c187611",
+      "placeholder": false
+    },
+    "S04_B02": {
+      "scene": "scene_04_turing_completeness",
+      "wav": "audio/wav/S04_B02.wav",
+      "duration": 19.248,
+      "pause_after": 0.5,
+      "text": "And here is the stunning consequence: in terms of what is computable in principle, Python, C++, and a minimalist 1936 tape machine are completely equivalent. Faster hardware and modern syntax give you speed and sanity\u2014never new mathematical reach.",
+      "sha256": "4394b33eb3f35fcc3eabdd58c6ad1888937cb24628413c00f01375b8fb508dbd",
+      "placeholder": false
+    },
+    "S04_B03": {
+      "scene": "scene_04_turing_completeness",
+      "wav": "audio/wav/S04_B03.wav",
+      "duration": 17.064,
+      "pause_after": 0.5,
+      "text": "Even more shocking is how tiny the ingredients for Turing completeness actually are. You don't need objects, floating-point math, or fancy libraries. You only need conditional branching\u2014an 'if'\u2014a way to read and write memory, and unbounded loops.",
+      "sha256": "c9a795fab0d9f8bb4a1334eb8111253e573bb691d1623d20900f9d49c92cbba8",
+      "placeholder": false
+    },
+    "S04_B04": {
+      "scene": "scene_04_turing_completeness",
+      "wav": "audio/wav/S04_B04.wav",
+      "duration": 19.944,
+      "pause_after": 0.5,
+      "text": "Because that threshold is so low, Turing completeness pops up in the strangest places. Take Rule 110: a one-dimensional strip of cells where each pixel's next color depends only on itself and its two neighbors\u2014just eight tiny rules\u2014yet it is proven Turing complete.",
+      "sha256": "a3f78d8afdd09829cc96f78d862418909a4c747f4790bd8a525d26b48cc18f51",
+      "placeholder": false
+    },
+    "S04_B05": {
+      "scene": "scene_04_turing_completeness",
+      "wav": "audio/wav/S04_B05.wav",
+      "duration": 17.424,
+      "pause_after": 0.5,
+      "text": "Or Conway's Game of Life: four simple birth-and-death rules on a 2D grid. From those alone, enthusiasts have built gliders that act as wires, logic gates, memory registers\u2014and even a working Turing machine running inside the Game of Life itself.",
+      "sha256": "f77a1cf4c3297abba6bb0265dbfc116eb28ece462ff61aa4c0c7253dd2ab5273",
+      "placeholder": false
+    },
+    "S04_B06": {
+      "scene": "scene_04_turing_completeness",
+      "wav": "audio/wav/S04_B06.wav",
+      "duration": 24.768,
+      "pause_after": 0.8,
+      "text": "One subtle nuance: real computers have finite RAM, so strictly speaking they're enormous finite-state machines\u2014while Turing completeness assumes unbounded memory. And sometimes engineers deliberately avoid it: regular expressions and Bitcoin's script language restrict loops on purpose, because once a system is Turing complete, you inherit a terrifying curse.",
+      "sha256": "55454b67b422b9c4a56c535fdb29d6e8f9edffc35774d44788dd277161937b2d",
+      "placeholder": false
+    },
+    "S05_B01": {
+      "scene": "scene_05_halting_problem",
+      "wav": "audio/wav/S05_B01.wav",
+      "duration": 22.656,
+      "pause_after": 0.5,
+      "text": "Every programmer has felt this pain: you write a loop, forget to update a counter, hit run, and your program freezes forever. Now imagine building the ultimate debugging tool\u2014an algorithm called Halt that takes any program P and any input I, inspects it, and guarantees an answer: either P will eventually halt, or it will loop forever.",
+      "sha256": "631e45f26a5a9c66d232d6d9d63a52fba121ada78e620d91fcb78ad823113550",
+      "placeholder": false
+    },
+    "S05_B02": {
+      "scene": "scene_05_halting_problem",
+      "wav": "audio/wav/S05_B02.wav",
+      "duration": 17.352,
+      "pause_after": 0.5,
+      "text": "Notice why you can't solve this just by running the program. If P stops after three seconds, great\u2014you know it halts. But if it's still running after ten hours, or ten billion years, how do you know whether it's trapped in an infinite loop, or about to finish on the very next step?",
+      "sha256": "a836e1b9361af6d5ed5987fb35b1ed9fe1a579f3dfd1fb5eb90b97438c40459a",
+      "placeholder": false
+    },
+    "S05_B03": {
+      "scene": "scene_05_halting_problem",
+      "wav": "audio/wav/S05_B03.wav",
+      "duration": 19.896,
+      "pause_after": 0.6,
+      "text": "Still, couldn't some super-clever static analyzer\u2014or a future superintelligent AI\u2014read the source code and always figure it out? In 1936, Turing proved the answer is no. Not 'not yet'. Not 'too slow'. It is mathematically impossible, and the proof fits on a napkin.",
+      "sha256": "dff015fd8cce28e53ac3725542efd6cf03042e287e639121dc8b714a2352df66",
+      "placeholder": false
+    },
+    "S05_B04": {
+      "scene": "scene_05_halting_problem",
+      "wav": "audio/wav/S05_B04.wav",
+      "duration": 26.184,
+      "pause_after": 0.6,
+      "text": "Suppose, just for the sake of argument, that this magical decider H actually exists. Since programs are just data, we can build a tiny mischievous wrapper program around H\u2014let's call it Paradox. Paradox takes a single program P as input, duplicates it, and feeds P into both inputs of H\u2014asking: 'Does P halt when given its own source code as input?'",
+      "sha256": "ab38687259ea91405eecd0be0e560f13053c7b8eac1bd51605db1f2c92f0f19c",
+      "placeholder": false
+    },
+    "S05_B05": {
+      "scene": "scene_05_halting_problem",
+      "wav": "audio/wav/S05_B05.wav",
+      "duration": 23.256,
+      "pause_after": 0.7,
+      "text": "Now we wire Paradox to do the exact opposite of whatever H predicts. If H outputs HALTS, Paradox intentionally enters an infinite loop and runs forever. If H outputs LOOPS, Paradox immediately stops and halts. Every piece here is completely valid code\u2014if H exists, then Paradox definitely exists too.",
+      "sha256": "0e2a1ca1d5460c023e569f72349f9f03a215232902f4479ef3c326c8f4d7806d",
+      "placeholder": false
+    },
+    "S05_B06": {
+      "scene": "scene_05_halting_problem",
+      "wav": "audio/wav/S05_B06.wav",
+      "duration": 12.6,
+      "pause_after": 0.9,
+      "text": "Now comes the twist. Since Paradox is itself a valid program, we can pass Paradox's own source code into itself\u2014and ask: what happens when we run Paradox of Paradox?",
+      "sha256": "2754ac4800c57110b2ad244a9a745b3eeccade90a304a01148b32553bcb40292",
+      "placeholder": false
+    },
+    "S05_B07": {
+      "scene": "scene_05_halting_problem",
+      "wav": "audio/wav/S05_B07.wav",
+      "duration": 21.936,
+      "pause_after": 0.6,
+      "text": "Watch both possibilities collapse. Suppose H predicts that Paradox of Paradox will halt. Then Paradox follows the top wire\u2014and loops forever! So H was wrong. Okay, suppose instead H predicts it will loop forever. Then Paradox follows the bottom wire\u2014and halts immediately! Once again, H was wrong.",
+      "sha256": "a0c45909ed4d785265671a4f7d3d68d28b90c89485cd01b53adfc63f171ff213",
+      "placeholder": false
+    },
+    "S05_B08": {
+      "scene": "scene_05_halting_problem",
+      "wav": "audio/wav/S05_B08.wav",
+      "duration": 11.736,
+      "pause_after": 0.8,
+      "text": "Every single step of our construction was rock solid except one: our initial assumption that H could exist. Therefore, no universal halting decider can ever be built.",
+      "sha256": "08e9e878dccc00eca5e989ee92ccd6e8bb2a37e45a681dc44cb966009d5309d5",
+      "placeholder": false
+    },
+    "S06_B01": {
+      "scene": "scene_06_implications_outro",
+      "wav": "audio/wav/S06_B01.wav",
+      "duration": 22.512,
+      "pause_after": 0.5,
+      "text": "This isn't just a quirky logic puzzle. Through a result called Rice's Theorem, the Halting Problem knocks over an entire row of real-world dreams: no compiler can perfectly optimize every program, no antivirus can catch every possible piece of malware with zero false alarms, and no automated tool can verify every bug in arbitrary code.",
+      "sha256": "816292ac73563f7b994a59c22950d8a449870a96d4c3c4b8c72573fcf79f9686",
+      "placeholder": false
+    },
+    "S06_B02": {
+      "scene": "scene_06_implications_outro",
+      "wav": "audio/wav/S06_B02.wav",
+      "duration": 25.44,
+      "pause_after": 0.5,
+      "text": "It even gives birth to functions that outgrow every algorithm imaginable\u2014like the Busy Beaver function, which asks for the longest a halting n-state Turing machine can possibly run. Just proving the fifth value\u2014over forty-seven million steps\u2014took decades and a formal computer proof in 2024; the sixth already collides with unsolved problems in pure mathematics.",
+      "sha256": "4d958d500f81aeaef035d58a3e041183248102f2b22ec438465d55d7f8047ffd",
+      "placeholder": false
+    },
+    "S06_B03": {
+      "scene": "scene_06_implications_outro",
+      "wav": "audio/wav/S06_B03.wav",
+      "duration": 24.984,
+      "pause_after": 2.0,
+      "text": "And Hilbert's dream of a universal truth machine? Turing's paper answered it with a permanent 'no', echoing Kurt G\u00f6del's incompleteness theorem just five years earlier. That is the quiet poetry of computer science: the exact same trick\u2014code acting on code\u2014that gives a humble strip of paper infinite versatility is the very reason computation can never fully know itself.",
+      "sha256": "52077ce031132586c100bb0bad5c6275472bf8fae0cfaf3cbb3444303be6bee9",
+      "placeholder": false
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "ai-videos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Unified Remotion workspace for AI-generated videos.",
+  "scripts": {
+    "studio": "remotion studio",
+    "typecheck": "tsc --noEmit",
+    "audio:bell-labs": "tsx scripts/generate-bell-labs-audio.ts",
+    "srt": "tsx scripts/generate-srt.ts",
+    "render:bell-labs": "remotion render src/index.ts BellLabs output/bell_labs.mp4",
+    "render:turing-machine": "remotion render src/index.ts TuringMachine output/turing_machine.mp4",
+    "render:all": "npm run render:bell-labs && npm run render:turing-machine"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
