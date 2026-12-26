@@ -1,0 +1,222 @@
+{
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "-2%",
+  "beats": {
+    "S01_B01": {
+      "scene": "scene_01_hook",
+      "wav": "mp3/S01_B01.mp3",
+      "duration": 18.84,
+      "pause_after": 0.55,
+      "text": "Every time you buy a book online, transfer money to a friend, or book a flight, your request quietly hits one of the most resilient inventions in software history. Beneath glossy apps and cloud dashboards sits an idea more than fifty-five years old: the relational database.",
+      "sha256": "d2c51a229053170566e8a448600288de337a6ddd73781e04b712f058264a07bf",
+      "placeholder": false
+    },
+    "S01_B02": {
+      "scene": "scene_01_hook",
+      "wav": "mp3/S01_B02.mp3",
+      "duration": 22.272,
+      "pause_after": 0.6,
+      "text": "Before 1970, databases worked like rigid mazes of physical pointers. Hierarchical systems like IMS forced data into strict trees, while network models like CODASYL wired records into tangled graphs. Whenever someone asked a brand-new business question, programmers had to rewrite low-level code just to walk the disk differently.",
+      "sha256": "a4f9ffc6520a7df30b02614498a27832e47aa71016f3e1a074f9fa95753530f4",
+      "placeholder": false
+    },
+    "S01_B03": {
+      "scene": "scene_01_hook",
+      "wav": "mp3/S01_B03.mp3",
+      "duration": 22.656,
+      "pause_after": 0.6,
+      "text": "Then in June 1970, IBM researcher Edgar F. Codd published a landmark paper: 'A Relational Model of Data for Large Shared Data Banks.' His radical insight was simple—separate what your data logically means from how it is physically stored. Programs should talk to clean mathematical tables, never raw disk pointers.",
+      "sha256": "f155b9992e26a0a020a50cec594fcb50582935bf35fac9f0d120f1e9754325fc",
+      "placeholder": false
+    },
+    "S01_B04": {
+      "scene": "scene_01_hook",
+      "wav": "mp3/S01_B04.mp3",
+      "duration": 17.04,
+      "pause_after": 0.85,
+      "text": "To see how that one insight powers modern software, we'll follow a single online bookstore across four pillars: relations and keys, normalization, relational algebra and SQL, and finally what happens under the hood with B-tree indexes and ACID transactions.",
+      "sha256": "a738a7773ad22f9989d38a4c5d484b0f2e26e68efdff63a679a1b04c160d2ba9",
+      "placeholder": false
+    },
+    "S02_B01": {
+      "scene": "scene_02_relations_keys",
+      "wav": "mp3/S02_B01.mp3",
+      "duration": 21.384,
+      "pause_after": 0.55,
+      "text": "First, let's clear up a classic myth. 'Relational' doesn't mean 'lines between tables.' It comes from mathematics: a relation is an unordered set of tuples—what we call rows—built over typed domains, or columns. For our bookstore, the Customers relation holds tuples of id, name, email, and city.",
+      "sha256": "301b29f24b868dfa36ebe94b442d842c8bd475df428feb0a2937f25139f0f132",
+      "placeholder": false
+    },
+    "S02_B02": {
+      "scene": "scene_02_relations_keys",
+      "wav": "mp3/S02_B02.mp3",
+      "duration": 22.632,
+      "pause_after": 0.55,
+      "text": "Because a mathematical set cannot contain duplicate elements, every row needs an unmistakable identity. That's the Primary Key. In Customers, the id column guarantees each customer is uniquely identifiable and never null. If someone tries to insert a second customer with id 101, the database rejects it on the spot.",
+      "sha256": "0b1488947102fe61a784edeb6fcee906338ccea8263222a57a4bc12e6e5749ce",
+      "placeholder": false
+    },
+    "S02_B03": {
+      "scene": "scene_02_relations_keys",
+      "wav": "mp3/S02_B03.mp3",
+      "duration": 25.344,
+      "pause_after": 0.6,
+      "text": "Tables connect safely through Foreign Keys. Each row in Orders stores a customer_id that must point to a real id in Customers. This rule—referential integrity—prevents ghost records. Try inserting an order for nonexistent customer 999, or deleting Alice while her orders exist, and the engine stops the bug before bad data ever lands.",
+      "sha256": "4e3701b81099d2aaba015fc59a9218401057d4dbb22159008a2401b5eb8dd0a3",
+      "placeholder": false
+    },
+    "S02_B04": {
+      "scene": "scene_02_relations_keys",
+      "wav": "mp3/S02_B04.mp3",
+      "duration": 16.584,
+      "pause_after": 0.85,
+      "text": "Put together, your schema becomes an enforceable data contract. Constraints like NOT NULL, UNIQUE, CHECK, and FOREIGN KEY move correctness out of scattered app code and right into the database itself—so every service reading that data can trust it.",
+      "sha256": "fbb528640b418d2802afc290db01472537bf9efe36657e57057a3023f8562562",
+      "placeholder": false
+    },
+    "S03_B01": {
+      "scene": "scene_03_normalization",
+      "wav": "mp3/S03_B01.mp3",
+      "duration": 27.936,
+      "pause_after": 0.6,
+      "text": "Now ask: why split our bookstore into multiple tables at all? Watch what happens if we cram everything into one flat spreadsheet called FlatOrders. Update Alice's email on one row and forget the other two—boom, an update anomaly and contradicting facts. Try adding a new book nobody has bought yet—an insert anomaly. Delete the only order for a book—and the book vanishes completely.",
+      "sha256": "44255203ef87785f951d44a2866e636e52fab7b3d254851f771001144a27c552",
+      "placeholder": false
+    },
+    "S03_B02": {
+      "scene": "scene_03_normalization",
+      "wav": "mp3/S03_B02.mp3",
+      "duration": 23.376,
+      "pause_after": 0.55,
+      "text": "Normalization is the step-by-step cure for those anomalies. First Normal Form, or 1NF, says every cell must hold one atomic value—no comma-separated lists like 'Dune, 1984' stuffed inside a single box. Breaking repeating items into separate rows makes every value clean, searchable, and unambiguous.",
+      "sha256": "b0977d603c1b555c4768e1e1c13c4635af48accf3cfb5f2f24dfdc711859d9a2",
+      "placeholder": false
+    },
+    "S03_B03": {
+      "scene": "scene_03_normalization",
+      "wav": "mp3/S03_B03.mp3",
+      "duration": 22.152,
+      "pause_after": 0.55,
+      "text": "Second Normal Form, or 2NF, tackles composite keys. When a row is uniquely identified by both order_id and book_id, the book's title and price depend only on book_id—just part of the key. Pulling Books into its own table eliminates repeating titles across thousands of orders.",
+      "sha256": "d16a14d94c5f9a22d799f017c5a337dd484e4633a3fe20682c81ac763808646b",
+      "placeholder": false
+    },
+    "S03_B04": {
+      "scene": "scene_03_normalization",
+      "wav": "mp3/S03_B04.mp3",
+      "duration": 29.952,
+      "pause_after": 0.85,
+      "text": "Third Normal Form, or 3NF, removes transitive dependencies—like customer_city sneaking into Orders through customer_id. Split Customers out, and we arrive at four crisp tables: Customers, Orders, OrderItems, and Books. Database designers sum up 3NF with an oath: every non-key attribute depends on the key, the whole key, and nothing but the key—so help me Codd.",
+      "sha256": "e94d492fb9908e7fd8b7b2cc1182c9addee5de666a576d050ed2799520311424",
+      "placeholder": false
+    },
+    "S04_B01": {
+      "scene": "scene_04_algebra_sql",
+      "wav": "mp3/S04_B01.mp3",
+      "duration": 22.224,
+      "pause_after": 0.55,
+      "text": "Splitting data cleanly solves anomalies—but now our bookstore facts live in four separate tables. To ask real questions, Codd gave us Relational Algebra: a compact set of mathematical operators that take relations as input and always return a brand-new relation as output, so operations snap together cleanly.",
+      "sha256": "d9b7954aa61e1edb0d48cf95c4a82171fd7cfe31d423e3d8773c5472615fd14d",
+      "placeholder": false
+    },
+    "S04_B02": {
+      "scene": "scene_04_algebra_sql",
+      "wav": "mp3/S04_B02.mp3",
+      "duration": 22.008,
+      "pause_after": 0.55,
+      "text": "Two workhorse operators handle filtering and shaping. Selection, written with sigma—and spelled WHERE in SQL—slices horizontally, keeping only rows matching a condition like total over fifty dollars. Projection, written with pi—or SELECT—slices vertically, keeping just the columns you actually need.",
+      "sha256": "3f190c55718c457be5b8178df8e57bce1a85d442e15990f1121a27892b02b870",
+      "placeholder": false
+    },
+    "S04_B03": {
+      "scene": "scene_04_algebra_sql",
+      "wav": "mp3/S04_B03.mp3",
+      "duration": 21.36,
+      "pause_after": 0.6,
+      "text": "To stitch tables back together, we use JOIN. Matching Customers.id to Orders.customer_id pairs each buyer with their purchases. With an INNER JOIN, only customers who actually placed orders appear. Switch to a LEFT JOIN, and even a brand-new customer with zero orders stays in the result—filled gracefully with NULL.",
+      "sha256": "13e6c0774c709f094216c346d31f4a246ec326e683ba7f6db98afb3506a5e77f",
+      "placeholder": false
+    },
+    "S04_B04": {
+      "scene": "scene_04_algebra_sql",
+      "wav": "mp3/S04_B04.mp3",
+      "duration": 23.184,
+      "pause_after": 0.85,
+      "text": "In 1974, Donald Chamberlin and Raymond Boyce turned that algebra into SQL—originally called SEQUEL. Its superpower is being declarative: you describe what result you want, not the loops to fetch it. Behind the scenes, a cost-based query optimizer translates your SQL into the fastest execution plan automatically.",
+      "sha256": "d3e9026617cf67e560e67ff68920f149967cd5b2cab57b226b5c0d72dd81ca42",
+      "placeholder": false
+    },
+    "S05_B01": {
+      "scene": "scene_05_btree_acid",
+      "wav": "mp3/S05_B01.mp3",
+      "duration": 17.76,
+      "pause_after": 0.5,
+      "text": "Now peek under the hood. When our bookstore grows to ten million orders, finding Alice's latest purchase by reading every single row—a full table scan—scales linearly with data size. Waiting seconds for a single lookup would bring any app to its knees.",
+      "sha256": "dc2f53f996a5401956e73ac4688d6184ca8a334509cba9ac378e8fa686219915",
+      "placeholder": false
+    },
+    "S05_B02": {
+      "scene": "scene_05_btree_acid",
+      "wav": "mp3/S05_B02.mp3",
+      "duration": 23.664,
+      "pause_after": 0.6,
+      "text": "That's why databases build B-plus-tree indexes. Instead of scanning ten million rows, the engine hops from a root page through one internal page straight to the target leaf—just three or four disk page reads in logarithmic time. Better yet, leaf pages link sideways to each other, turning date-range queries into effortless linear glides.",
+      "sha256": "cdb1df4b795c21c4c053ee0ccf8444b7cf2dd17dc608aa230f4bb0a81d068e81",
+      "placeholder": false
+    },
+    "S05_B03": {
+      "scene": "scene_05_btree_acid",
+      "wav": "mp3/S05_B03.mp3",
+      "duration": 15.456,
+      "pause_after": 0.55,
+      "text": "Speed alone isn't enough if the data turns corrupt. Imagine two shoppers hitting 'Buy' on the last signed copy of Dune at the exact same millisecond—or the power cord yanking out halfway through transferring fifty dollars from Alice's account to Bob's.",
+      "sha256": "b337749bd771973b6664bb4ae5f9ca5ba9dc263937aa1435e2756e54e5652710",
+      "placeholder": false
+    },
+    "S05_B04": {
+      "scene": "scene_05_btree_acid",
+      "wav": "mp3/S05_B04.mp3",
+      "duration": 30.096,
+      "pause_after": 0.6,
+      "text": "Transactions protect you with four guarantees called ACID. Atomicity means all-or-nothing: crash mid-transfer and the database rolls back completely. Consistency ensures rules like non-negative balances always hold. Isolation uses MVCC snapshots or locks so concurrent queries don't see half-finished edits. And Durability writes every change to a Write-Ahead Log on disk before saying COMMIT.",
+      "sha256": "589bc6bcdecd70a571f6323f62970cd272806305ec442c3f63c9e62016e3efcf",
+      "placeholder": false
+    },
+    "S05_B05": {
+      "scene": "scene_05_btree_acid",
+      "wav": "mp3/S05_B05.mp3",
+      "duration": 21.024,
+      "pause_after": 0.85,
+      "text": "Of course, engineering is all tradeoffs. Every extra index speeds up reads but slows down inserts and updates because the tree must stay balanced. And stricter isolation prevents subtle race conditions at the cost of lower concurrency. Good database design balances those forces deliberately.",
+      "sha256": "9f881b21159fce949cf30764fa6957ed87da9c66499db3870692aea16c46dc9c",
+      "placeholder": false
+    },
+    "S06_B01": {
+      "scene": "scene_06_outro",
+      "wav": "mp3/S06_B01.mp3",
+      "duration": 23.256,
+      "pause_after": 0.55,
+      "text": "More than half a century after Codd's paper, relational databases are stronger than ever. PostgreSQL and MySQL power the backbone of the web, SQLite quietly runs trillions of times inside phones and browsers, and modern systems blend SQL seamlessly with JSON, distributed consensus, and AI vector search.",
+      "sha256": "a6c4410d412c7237d576b1412406b07b059dba6d8eafdbb31bfb33ecf90ce8bc",
+      "placeholder": false
+    },
+    "S06_B02": {
+      "scene": "scene_06_outro",
+      "wav": "mp3/S06_B02.mp3",
+      "duration": 20.064,
+      "pause_after": 0.6,
+      "text": "Look at how cleanly the four pillars fit together: sets and keys enforce truth, normalization eliminates contradictions, relational algebra and declarative SQL turn questions into optimized plans, and B-trees with ACID guarantees deliver both blazing speed and unbreakable trust.",
+      "sha256": "41d1b19749f60cc9d8dca98e7d27b1aa0eb9a7bf4bc4b8e428661a0fad4cf0ef",
+      "placeholder": false
+    },
+    "S06_B03": {
+      "scene": "scene_06_outro",
+      "wav": "mp3/S06_B03.mp3",
+      "duration": 18.36,
+      "pause_after": 2.5,
+      "text": "Frameworks and trends reinvent themselves every few years. Yet a clear mathematical model—simple enough to teach in one video, strong enough to run the global economy—still sits right at the heart of software. That is the quiet genius of the relational database.",
+      "sha256": "93f65b90b7a643da5bd785c29e4af8713acc84cfd88f6d2af23a7a29f6165491",
+      "placeholder": false
+    }
+  }
+}

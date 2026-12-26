@@ -1,0 +1,5804 @@
+{
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "-2%",
+  "beats": {
+    "S01_B01": [
+      {
+        "text": "Every",
+        "start": 0.102,
+        "end": 0.319
+      },
+      {
+        "text": "time",
+        "start": 0.319,
+        "end": 0.561
+      },
+      {
+        "text": "you",
+        "start": 0.561,
+        "end": 0.689
+      },
+      {
+        "text": "buy",
+        "start": 0.689,
+        "end": 0.842
+      },
+      {
+        "text": "a",
+        "start": 0.855,
+        "end": 0.906
+      },
+      {
+        "text": "book",
+        "start": 0.906,
+        "end": 1.122
+      },
+      {
+        "text": "online",
+        "start": 1.135,
+        "end": 1.696
+      },
+      {
+        "text": "transfer",
+        "start": 1.977,
+        "end": 2.423
+      },
+      {
+        "text": "money",
+        "start": 2.423,
+        "end": 2.704
+      },
+      {
+        "text": "to",
+        "start": 2.704,
+        "end": 2.844
+      },
+      {
+        "text": "a",
+        "start": 2.844,
+        "end": 2.908
+      },
+      {
+        "text": "friend",
+        "start": 2.921,
+        "end": 3.418
+      },
+      {
+        "text": "or",
+        "start": 3.852,
+        "end": 3.967
+      },
+      {
+        "text": "book",
+        "start": 3.967,
+        "end": 4.171
+      },
+      {
+        "text": "a",
+        "start": 4.184,
+        "end": 4.247
+      },
+      {
+        "text": "flight",
+        "start": 4.26,
+        "end": 4.745
+      },
+      {
+        "text": "your",
+        "start": 5.319,
+        "end": 5.434
+      },
+      {
+        "text": "request",
+        "start": 5.434,
+        "end": 5.893
+      },
+      {
+        "text": "quietly",
+        "start": 5.906,
+        "end": 6.505
+      },
+      {
+        "text": "hits",
+        "start": 6.505,
+        "end": 7.003
+      },
+      {
+        "text": "one",
+        "start": 7.194,
+        "end": 7.321
+      },
+      {
+        "text": "of",
+        "start": 7.321,
+        "end": 7.36
+      },
+      {
+        "text": "the",
+        "start": 7.36,
+        "end": 7.423
+      },
+      {
+        "text": "most",
+        "start": 7.423,
+        "end": 7.742
+      },
+      {
+        "text": "resilient",
+        "start": 7.755,
+        "end": 8.393
+      },
+      {
+        "text": "inventions",
+        "start": 8.393,
+        "end": 9.082
+      },
+      {
+        "text": "in",
+        "start": 9.082,
+        "end": 9.184
+      },
+      {
+        "text": "software",
+        "start": 9.184,
+        "end": 9.668
+      },
+      {
+        "text": "history",
+        "start": 9.668,
+        "end": 10.191
+      },
+      {
+        "text": "Beneath",
+        "start": 10.612,
+        "end": 10.906
+      },
+      {
+        "text": "glossy",
+        "start": 10.918,
+        "end": 11.492
+      },
+      {
+        "text": "apps",
+        "start": 11.492,
+        "end": 11.939
+      },
+      {
+        "text": "and",
+        "start": 12.079,
+        "end": 12.232
+      },
+      {
+        "text": "cloud",
+        "start": 12.245,
+        "end": 12.742
+      },
+      {
+        "text": "dashboards",
+        "start": 12.806,
+        "end": 13.444
+      },
+      {
+        "text": "sits",
+        "start": 13.635,
+        "end": 13.852
+      },
+      {
+        "text": "an",
+        "start": 13.852,
+        "end": 13.941
+      },
+      {
+        "text": "idea",
+        "start": 13.954,
+        "end": 14.643
+      },
+      {
+        "text": "more",
+        "start": 14.821,
+        "end": 15.076
+      },
+      {
+        "text": "than",
+        "start": 15.089,
+        "end": 15.242
+      },
+      {
+        "text": "fifty-five",
+        "start": 15.255,
+        "end": 16.033
+      },
+      {
+        "text": "years",
+        "start": 16.033,
+        "end": 16.39
+      },
+      {
+        "text": "old",
+        "start": 16.403,
+        "end": 16.684
+      },
+      {
+        "text": "the",
+        "start": 17.143,
+        "end": 17.219
+      },
+      {
+        "text": "relational",
+        "start": 17.219,
+        "end": 17.679
+      },
+      {
+        "text": "database",
+        "start": 17.691,
+        "end": 18.457
+      }
+    ],
+    "S01_B02": [
+      {
+        "text": "Before",
+        "start": 0.102,
+        "end": 0.332
+      },
+      {
+        "text": "1970",
+        "start": 0.332,
+        "end": 1.224
+      },
+      {
+        "text": "databases",
+        "start": 1.48,
+        "end": 2.181
+      },
+      {
+        "text": "worked",
+        "start": 2.194,
+        "end": 2.551
+      },
+      {
+        "text": "like",
+        "start": 2.551,
+        "end": 2.781
+      },
+      {
+        "text": "rigid",
+        "start": 2.844,
+        "end": 3.291
+      },
+      {
+        "text": "mazes",
+        "start": 3.304,
+        "end": 4.145
+      },
+      {
+        "text": "of",
+        "start": 4.222,
+        "end": 4.324
+      },
+      {
+        "text": "physical",
+        "start": 4.337,
+        "end": 4.783
+      },
+      {
+        "text": "pointers",
+        "start": 4.783,
+        "end": 5.472
+      },
+      {
+        "text": "Hierarchical",
+        "start": 5.893,
+        "end": 6.594
+      },
+      {
+        "text": "systems",
+        "start": 6.594,
+        "end": 7.168
+      },
+      {
+        "text": "like",
+        "start": 7.181,
+        "end": 7.372
+      },
+      {
+        "text": "IMS",
+        "start": 7.513,
+        "end": 8.125
+      },
+      {
+        "text": "forced",
+        "start": 8.227,
+        "end": 8.597
+      },
+      {
+        "text": "data",
+        "start": 8.597,
+        "end": 9.031
+      },
+      {
+        "text": "into",
+        "start": 9.107,
+        "end": 9.311
+      },
+      {
+        "text": "strict",
+        "start": 9.324,
+        "end": 9.809
+      },
+      {
+        "text": "trees",
+        "start": 9.809,
+        "end": 10.434
+      },
+      {
+        "text": "while",
+        "start": 10.816,
+        "end": 10.982
+      },
+      {
+        "text": "network",
+        "start": 10.995,
+        "end": 11.365
+      },
+      {
+        "text": "models",
+        "start": 11.378,
+        "end": 11.76
+      },
+      {
+        "text": "like",
+        "start": 11.76,
+        "end": 11.888
+      },
+      {
+        "text": "CODASYL",
+        "start": 11.888,
+        "end": 12.564
+      },
+      {
+        "text": "wired",
+        "start": 12.564,
+        "end": 13.048
+      },
+      {
+        "text": "records",
+        "start": 13.048,
+        "end": 13.508
+      },
+      {
+        "text": "into",
+        "start": 13.52,
+        "end": 13.699
+      },
+      {
+        "text": "tangled",
+        "start": 13.699,
+        "end": 14.12
+      },
+      {
+        "text": "graphs",
+        "start": 14.12,
+        "end": 14.745
+      },
+      {
+        "text": "Whenever",
+        "start": 15.14,
+        "end": 15.434
+      },
+      {
+        "text": "someone",
+        "start": 15.446,
+        "end": 15.689
+      },
+      {
+        "text": "asked",
+        "start": 15.689,
+        "end": 15.969
+      },
+      {
+        "text": "a",
+        "start": 15.982,
+        "end": 16.02
+      },
+      {
+        "text": "brand-new",
+        "start": 16.02,
+        "end": 16.429
+      },
+      {
+        "text": "business",
+        "start": 16.429,
+        "end": 16.786
+      },
+      {
+        "text": "question",
+        "start": 16.786,
+        "end": 17.309
+      },
+      {
+        "text": "programmers",
+        "start": 17.577,
+        "end": 18.125
+      },
+      {
+        "text": "had",
+        "start": 18.138,
+        "end": 18.291
+      },
+      {
+        "text": "to",
+        "start": 18.291,
+        "end": 18.393
+      },
+      {
+        "text": "rewrite",
+        "start": 18.495,
+        "end": 19.043
+      },
+      {
+        "text": "low-level",
+        "start": 19.056,
+        "end": 19.668
+      },
+      {
+        "text": "code",
+        "start": 19.668,
+        "end": 20.013
+      },
+      {
+        "text": "just",
+        "start": 20.217,
+        "end": 20.408
+      },
+      {
+        "text": "to",
+        "start": 20.408,
+        "end": 20.485
+      },
+      {
+        "text": "walk",
+        "start": 20.485,
+        "end": 20.816
+      },
+      {
+        "text": "the",
+        "start": 20.816,
+        "end": 20.957
+      },
+      {
+        "text": "disk",
+        "start": 20.957,
+        "end": 21.276
+      },
+      {
+        "text": "differently",
+        "start": 21.288,
+        "end": 21.901
+      }
+    ],
+    "S01_B03": [
+      {
+        "text": "Then",
+        "start": 0.102,
+        "end": 0.268
+      },
+      {
+        "text": "in",
+        "start": 0.268,
+        "end": 0.357
+      },
+      {
+        "text": "June 1970",
+        "start": 0.37,
+        "end": 1.531
+      },
+      {
+        "text": "IBM",
+        "start": 1.926,
+        "end": 2.411
+      },
+      {
+        "text": "researcher",
+        "start": 2.411,
+        "end": 3.112
+      },
+      {
+        "text": "Edgar",
+        "start": 3.24,
+        "end": 3.661
+      },
+      {
+        "text": "F",
+        "start": 3.75,
+        "end": 4.247
+      },
+      {
+        "text": "Codd",
+        "start": 4.541,
+        "end": 4.847
+      },
+      {
+        "text": "published",
+        "start": 4.86,
+        "end": 5.332
+      },
+      {
+        "text": "a",
+        "start": 5.446,
+        "end": 5.523
+      },
+      {
+        "text": "landmark",
+        "start": 5.536,
+        "end": 6.263
+      },
+      {
+        "text": "paper",
+        "start": 6.263,
+        "end": 6.658
+      },
+      {
+        "text": "A",
+        "start": 7.219,
+        "end": 7.232
+      },
+      {
+        "text": "Relational",
+        "start": 7.245,
+        "end": 7.755
+      },
+      {
+        "text": "Model",
+        "start": 7.755,
+        "end": 8.087
+      },
+      {
+        "text": "of",
+        "start": 8.087,
+        "end": 8.202
+      },
+      {
+        "text": "Data",
+        "start": 8.202,
+        "end": 8.52
+      },
+      {
+        "text": "for",
+        "start": 8.712,
+        "end": 8.89
+      },
+      {
+        "text": "Large",
+        "start": 8.903,
+        "end": 9.375
+      },
+      {
+        "text": "Shared",
+        "start": 9.388,
+        "end": 9.796
+      },
+      {
+        "text": "Data",
+        "start": 9.809,
+        "end": 10.051
+      },
+      {
+        "text": "Banks",
+        "start": 10.051,
+        "end": 10.612
+      },
+      {
+        "text": "His",
+        "start": 11.046,
+        "end": 11.148
+      },
+      {
+        "text": "radical",
+        "start": 11.148,
+        "end": 11.556
+      },
+      {
+        "text": "insight",
+        "start": 11.556,
+        "end": 12.092
+      },
+      {
+        "text": "was",
+        "start": 12.283,
+        "end": 12.474
+      },
+      {
+        "text": "simple",
+        "start": 12.487,
+        "end": 13.125
+      },
+      {
+        "text": "separate",
+        "start": 13.622,
+        "end": 14.056
+      },
+      {
+        "text": "what",
+        "start": 14.056,
+        "end": 14.158
+      },
+      {
+        "text": "your",
+        "start": 14.171,
+        "end": 14.273
+      },
+      {
+        "text": "data",
+        "start": 14.286,
+        "end": 14.592
+      },
+      {
+        "text": "logically",
+        "start": 14.605,
+        "end": 15.332
+      },
+      {
+        "text": "means",
+        "start": 15.332,
+        "end": 15.753
+      },
+      {
+        "text": "from",
+        "start": 15.753,
+        "end": 15.918
+      },
+      {
+        "text": "how",
+        "start": 15.918,
+        "end": 16.199
+      },
+      {
+        "text": "it",
+        "start": 16.212,
+        "end": 16.25
+      },
+      {
+        "text": "is",
+        "start": 16.25,
+        "end": 16.352
+      },
+      {
+        "text": "physically",
+        "start": 16.365,
+        "end": 16.875
+      },
+      {
+        "text": "stored",
+        "start": 16.888,
+        "end": 17.372
+      },
+      {
+        "text": "Programs",
+        "start": 17.793,
+        "end": 18.24
+      },
+      {
+        "text": "should",
+        "start": 18.253,
+        "end": 18.444
+      },
+      {
+        "text": "talk",
+        "start": 18.457,
+        "end": 18.776
+      },
+      {
+        "text": "to",
+        "start": 18.788,
+        "end": 18.916
+      },
+      {
+        "text": "clean",
+        "start": 18.929,
+        "end": 19.26
+      },
+      {
+        "text": "mathematical",
+        "start": 19.26,
+        "end": 19.898
+      },
+      {
+        "text": "tables",
+        "start": 19.898,
+        "end": 20.459
+      },
+      {
+        "text": "never",
+        "start": 20.727,
+        "end": 21.046
+      },
+      {
+        "text": "raw",
+        "start": 21.059,
+        "end": 21.314
+      },
+      {
+        "text": "disk",
+        "start": 21.314,
+        "end": 21.671
+      },
+      {
+        "text": "pointers",
+        "start": 21.671,
+        "end": 22.27
+      }
+    ],
+    "S01_B04": [
+      {
+        "text": "To",
+        "start": 0.102,
+        "end": 0.179
+      },
+      {
+        "text": "see",
+        "start": 0.179,
+        "end": 0.395
+      },
+      {
+        "text": "how",
+        "start": 0.395,
+        "end": 0.791
+      },
+      {
+        "text": "that",
+        "start": 0.855,
+        "end": 1.212
+      },
+      {
+        "text": "one",
+        "start": 1.212,
+        "end": 1.556
+      },
+      {
+        "text": "insight",
+        "start": 1.556,
+        "end": 2.156
+      },
+      {
+        "text": "powers",
+        "start": 2.168,
+        "end": 2.666
+      },
+      {
+        "text": "modern",
+        "start": 2.666,
+        "end": 2.946
+      },
+      {
+        "text": "software",
+        "start": 2.946,
+        "end": 3.61
+      },
+      {
+        "text": "we'll",
+        "start": 4.018,
+        "end": 4.145
+      },
+      {
+        "text": "follow",
+        "start": 4.158,
+        "end": 4.477
+      },
+      {
+        "text": "a",
+        "start": 4.477,
+        "end": 4.515
+      },
+      {
+        "text": "single",
+        "start": 4.515,
+        "end": 4.974
+      },
+      {
+        "text": "online",
+        "start": 4.987,
+        "end": 5.408
+      },
+      {
+        "text": "bookstore",
+        "start": 5.421,
+        "end": 5.906
+      },
+      {
+        "text": "across",
+        "start": 5.906,
+        "end": 6.276
+      },
+      {
+        "text": "four",
+        "start": 6.288,
+        "end": 6.518
+      },
+      {
+        "text": "pillars",
+        "start": 6.518,
+        "end": 7.054
+      },
+      {
+        "text": "relations",
+        "start": 7.513,
+        "end": 8.1
+      },
+      {
+        "text": "and",
+        "start": 8.112,
+        "end": 8.214
+      },
+      {
+        "text": "keys",
+        "start": 8.214,
+        "end": 8.865
+      },
+      {
+        "text": "normalization",
+        "start": 9.12,
+        "end": 10
+      },
+      {
+        "text": "relational",
+        "start": 10.217,
+        "end": 10.625
+      },
+      {
+        "text": "algebra",
+        "start": 10.638,
+        "end": 11.122
+      },
+      {
+        "text": "and",
+        "start": 11.135,
+        "end": 11.237
+      },
+      {
+        "text": "SQL",
+        "start": 11.237,
+        "end": 11.862
+      },
+      {
+        "text": "and",
+        "start": 12.347,
+        "end": 12.398
+      },
+      {
+        "text": "finally",
+        "start": 12.411,
+        "end": 12.883
+      },
+      {
+        "text": "what",
+        "start": 12.883,
+        "end": 13.036
+      },
+      {
+        "text": "happens",
+        "start": 13.036,
+        "end": 13.495
+      },
+      {
+        "text": "under",
+        "start": 13.508,
+        "end": 13.673
+      },
+      {
+        "text": "the",
+        "start": 13.686,
+        "end": 13.75
+      },
+      {
+        "text": "hood",
+        "start": 13.75,
+        "end": 14.018
+      },
+      {
+        "text": "with",
+        "start": 14.018,
+        "end": 14.171
+      },
+      {
+        "text": "B-tree",
+        "start": 14.196,
+        "end": 14.617
+      },
+      {
+        "text": "indexes",
+        "start": 14.617,
+        "end": 15.204
+      },
+      {
+        "text": "and",
+        "start": 15.217,
+        "end": 15.395
+      },
+      {
+        "text": "ACID",
+        "start": 15.51,
+        "end": 15.816
+      },
+      {
+        "text": "transactions",
+        "start": 15.816,
+        "end": 16.671
+      }
+    ],
+    "S02_B01": [
+      {
+        "text": "First",
+        "start": 0.14,
+        "end": 0.523
+      },
+      {
+        "text": "let's",
+        "start": 0.791,
+        "end": 0.931
+      },
+      {
+        "text": "clear",
+        "start": 0.931,
+        "end": 1.199
+      },
+      {
+        "text": "up",
+        "start": 1.199,
+        "end": 1.327
+      },
+      {
+        "text": "a",
+        "start": 1.339,
+        "end": 1.39
+      },
+      {
+        "text": "classic",
+        "start": 1.403,
+        "end": 1.926
+      },
+      {
+        "text": "myth",
+        "start": 1.926,
+        "end": 2.398
+      },
+      {
+        "text": "Relational",
+        "start": 2.87,
+        "end": 3.418
+      },
+      {
+        "text": "doesn't",
+        "start": 3.712,
+        "end": 3.98
+      },
+      {
+        "text": "mean",
+        "start": 3.98,
+        "end": 4.209
+      },
+      {
+        "text": "lines",
+        "start": 4.222,
+        "end": 4.643
+      },
+      {
+        "text": "between",
+        "start": 4.643,
+        "end": 5
+      },
+      {
+        "text": "tables",
+        "start": 5.013,
+        "end": 5.587
+      },
+      {
+        "text": "It",
+        "start": 5.918,
+        "end": 5.995
+      },
+      {
+        "text": "comes",
+        "start": 5.995,
+        "end": 6.237
+      },
+      {
+        "text": "from",
+        "start": 6.237,
+        "end": 6.352
+      },
+      {
+        "text": "mathematics",
+        "start": 6.365,
+        "end": 7.143
+      },
+      {
+        "text": "a",
+        "start": 7.628,
+        "end": 7.666
+      },
+      {
+        "text": "relation",
+        "start": 7.666,
+        "end": 8.291
+      },
+      {
+        "text": "is",
+        "start": 8.304,
+        "end": 8.431
+      },
+      {
+        "text": "an",
+        "start": 8.431,
+        "end": 8.559
+      },
+      {
+        "text": "unordered",
+        "start": 8.622,
+        "end": 9.12
+      },
+      {
+        "text": "set",
+        "start": 9.12,
+        "end": 9.452
+      },
+      {
+        "text": "of",
+        "start": 9.452,
+        "end": 9.554
+      },
+      {
+        "text": "tuples",
+        "start": 9.566,
+        "end": 10.255
+      },
+      {
+        "text": "what",
+        "start": 10.472,
+        "end": 10.599
+      },
+      {
+        "text": "we",
+        "start": 10.6,
+        "end": 10.714
+      },
+      {
+        "text": "call",
+        "start": 10.714,
+        "end": 11.02
+      },
+      {
+        "text": "rows",
+        "start": 11.033,
+        "end": 11.633
+      },
+      {
+        "text": "built",
+        "start": 11.875,
+        "end": 12.194
+      },
+      {
+        "text": "over",
+        "start": 12.207,
+        "end": 12.423
+      },
+      {
+        "text": "typed",
+        "start": 12.436,
+        "end": 12.793
+      },
+      {
+        "text": "domains",
+        "start": 12.793,
+        "end": 13.571
+      },
+      {
+        "text": "or",
+        "start": 13.61,
+        "end": 13.712
+      },
+      {
+        "text": "columns",
+        "start": 13.712,
+        "end": 14.362
+      },
+      {
+        "text": "For",
+        "start": 14.821,
+        "end": 14.936
+      },
+      {
+        "text": "our",
+        "start": 14.936,
+        "end": 15.038
+      },
+      {
+        "text": "bookstore",
+        "start": 15.038,
+        "end": 15.638
+      },
+      {
+        "text": "the",
+        "start": 15.88,
+        "end": 15.969
+      },
+      {
+        "text": "Customers",
+        "start": 15.969,
+        "end": 16.441
+      },
+      {
+        "text": "relation",
+        "start": 16.454,
+        "end": 16.926
+      },
+      {
+        "text": "holds",
+        "start": 16.926,
+        "end": 17.258
+      },
+      {
+        "text": "tuples",
+        "start": 17.321,
+        "end": 17.768
+      },
+      {
+        "text": "of",
+        "start": 17.768,
+        "end": 17.832
+      },
+      {
+        "text": "id",
+        "start": 17.832,
+        "end": 18.329
+      },
+      {
+        "text": "name",
+        "start": 18.865,
+        "end": 19.286
+      },
+      {
+        "text": "email",
+        "start": 19.758,
+        "end": 20.281
+      },
+      {
+        "text": "and",
+        "start": 20.523,
+        "end": 20.587
+      },
+      {
+        "text": "city",
+        "start": 20.6,
+        "end": 21.008
+      }
+    ],
+    "S02_B02": [
+      {
+        "text": "Because",
+        "start": 0.102,
+        "end": 0.357
+      },
+      {
+        "text": "a",
+        "start": 0.357,
+        "end": 0.395
+      },
+      {
+        "text": "mathematical",
+        "start": 0.395,
+        "end": 1.084
+      },
+      {
+        "text": "set",
+        "start": 1.097,
+        "end": 1.492
+      },
+      {
+        "text": "cannot",
+        "start": 1.543,
+        "end": 2.028
+      },
+      {
+        "text": "contain",
+        "start": 2.041,
+        "end": 2.449
+      },
+      {
+        "text": "duplicate",
+        "start": 2.462,
+        "end": 2.921
+      },
+      {
+        "text": "elements",
+        "start": 2.921,
+        "end": 3.469
+      },
+      {
+        "text": "every",
+        "start": 3.878,
+        "end": 4.158
+      },
+      {
+        "text": "row",
+        "start": 4.171,
+        "end": 4.528
+      },
+      {
+        "text": "needs",
+        "start": 4.528,
+        "end": 5.051
+      },
+      {
+        "text": "an",
+        "start": 5.217,
+        "end": 5.421
+      },
+      {
+        "text": "unmistakable",
+        "start": 5.472,
+        "end": 6.365
+      },
+      {
+        "text": "identity",
+        "start": 6.365,
+        "end": 6.926
+      },
+      {
+        "text": "That's",
+        "start": 7.36,
+        "end": 7.513
+      },
+      {
+        "text": "the",
+        "start": 7.513,
+        "end": 7.602
+      },
+      {
+        "text": "Primary",
+        "start": 7.602,
+        "end": 8.087
+      },
+      {
+        "text": "Key",
+        "start": 8.1,
+        "end": 8.495
+      },
+      {
+        "text": "In",
+        "start": 8.89,
+        "end": 9.005
+      },
+      {
+        "text": "Customers",
+        "start": 9.005,
+        "end": 9.707
+      },
+      {
+        "text": "the",
+        "start": 9.872,
+        "end": 10
+      },
+      {
+        "text": "id",
+        "start": 10.102,
+        "end": 10.676
+      },
+      {
+        "text": "column",
+        "start": 10.676,
+        "end": 11.11
+      },
+      {
+        "text": "guarantees",
+        "start": 11.11,
+        "end": 11.786
+      },
+      {
+        "text": "each",
+        "start": 11.939,
+        "end": 12.143
+      },
+      {
+        "text": "customer",
+        "start": 12.143,
+        "end": 12.679
+      },
+      {
+        "text": "is",
+        "start": 12.972,
+        "end": 13.099
+      },
+      {
+        "text": "uniquely",
+        "start": 13.112,
+        "end": 13.776
+      },
+      {
+        "text": "identifiable",
+        "start": 13.776,
+        "end": 14.656
+      },
+      {
+        "text": "and",
+        "start": 14.872,
+        "end": 14.987
+      },
+      {
+        "text": "never",
+        "start": 14.987,
+        "end": 15.204
+      },
+      {
+        "text": "null",
+        "start": 15.217,
+        "end": 15.536
+      },
+      {
+        "text": "If",
+        "start": 15.944,
+        "end": 16.046
+      },
+      {
+        "text": "someone",
+        "start": 16.046,
+        "end": 16.314
+      },
+      {
+        "text": "tries",
+        "start": 16.327,
+        "end": 16.722
+      },
+      {
+        "text": "to",
+        "start": 16.722,
+        "end": 16.824
+      },
+      {
+        "text": "insert",
+        "start": 16.824,
+        "end": 17.232
+      },
+      {
+        "text": "a",
+        "start": 17.245,
+        "end": 17.283
+      },
+      {
+        "text": "second",
+        "start": 17.296,
+        "end": 17.755
+      },
+      {
+        "text": "customer",
+        "start": 17.755,
+        "end": 18.278
+      },
+      {
+        "text": "with",
+        "start": 18.431,
+        "end": 18.61
+      },
+      {
+        "text": "id",
+        "start": 18.622,
+        "end": 19.133
+      },
+      {
+        "text": "101",
+        "start": 19.133,
+        "end": 19.923
+      },
+      {
+        "text": "the",
+        "start": 20.332,
+        "end": 20.434
+      },
+      {
+        "text": "database",
+        "start": 20.446,
+        "end": 21.059
+      },
+      {
+        "text": "rejects",
+        "start": 21.071,
+        "end": 21.518
+      },
+      {
+        "text": "it",
+        "start": 21.518,
+        "end": 21.569
+      },
+      {
+        "text": "on",
+        "start": 21.569,
+        "end": 21.658
+      },
+      {
+        "text": "the",
+        "start": 21.658,
+        "end": 21.709
+      },
+      {
+        "text": "spot",
+        "start": 21.722,
+        "end": 22.232
+      }
+    ],
+    "S02_B03": [
+      {
+        "text": "Tables",
+        "start": 0.102,
+        "end": 0.383
+      },
+      {
+        "text": "connect",
+        "start": 0.383,
+        "end": 0.727
+      },
+      {
+        "text": "safely",
+        "start": 0.74,
+        "end": 1.492
+      },
+      {
+        "text": "through",
+        "start": 1.645,
+        "end": 1.926
+      },
+      {
+        "text": "Foreign",
+        "start": 1.926,
+        "end": 2.321
+      },
+      {
+        "text": "Keys",
+        "start": 2.321,
+        "end": 2.921
+      },
+      {
+        "text": "Each",
+        "start": 3.342,
+        "end": 3.508
+      },
+      {
+        "text": "row",
+        "start": 3.52,
+        "end": 3.763
+      },
+      {
+        "text": "in",
+        "start": 3.763,
+        "end": 3.865
+      },
+      {
+        "text": "Orders",
+        "start": 3.878,
+        "end": 4.222
+      },
+      {
+        "text": "stores",
+        "start": 4.222,
+        "end": 4.579
+      },
+      {
+        "text": "a",
+        "start": 4.579,
+        "end": 4.643
+      },
+      {
+        "text": "customer_id",
+        "start": 4.643,
+        "end": 6.046
+      },
+      {
+        "text": "that",
+        "start": 6.199,
+        "end": 6.314
+      },
+      {
+        "text": "must",
+        "start": 6.327,
+        "end": 6.594
+      },
+      {
+        "text": "point",
+        "start": 6.594,
+        "end": 6.888
+      },
+      {
+        "text": "to",
+        "start": 6.888,
+        "end": 7.003
+      },
+      {
+        "text": "a",
+        "start": 7.003,
+        "end": 7.105
+      },
+      {
+        "text": "real",
+        "start": 7.105,
+        "end": 7.538
+      },
+      {
+        "text": "id",
+        "start": 7.551,
+        "end": 8.074
+      },
+      {
+        "text": "in",
+        "start": 8.227,
+        "end": 8.316
+      },
+      {
+        "text": "Customers",
+        "start": 8.316,
+        "end": 9.043
+      },
+      {
+        "text": "This",
+        "start": 9.452,
+        "end": 9.77
+      },
+      {
+        "text": "rule",
+        "start": 9.77,
+        "end": 10.14
+      },
+      {
+        "text": "referential",
+        "start": 10.689,
+        "end": 11.276
+      },
+      {
+        "text": "integrity",
+        "start": 11.288,
+        "end": 11.875
+      },
+      {
+        "text": "prevents",
+        "start": 12.092,
+        "end": 12.513
+      },
+      {
+        "text": "ghost",
+        "start": 12.526,
+        "end": 12.921
+      },
+      {
+        "text": "records",
+        "start": 12.934,
+        "end": 13.533
+      },
+      {
+        "text": "Try",
+        "start": 13.954,
+        "end": 14.158
+      },
+      {
+        "text": "inserting",
+        "start": 14.158,
+        "end": 14.643
+      },
+      {
+        "text": "an",
+        "start": 14.643,
+        "end": 14.745
+      },
+      {
+        "text": "order",
+        "start": 14.758,
+        "end": 15.166
+      },
+      {
+        "text": "for",
+        "start": 15.179,
+        "end": 15.332
+      },
+      {
+        "text": "nonexistent",
+        "start": 15.332,
+        "end": 16.212
+      },
+      {
+        "text": "customer",
+        "start": 16.224,
+        "end": 16.709
+      },
+      {
+        "text": "999",
+        "start": 16.964,
+        "end": 18.176
+      },
+      {
+        "text": "or",
+        "start": 18.648,
+        "end": 18.775
+      },
+      {
+        "text": "deleting",
+        "start": 18.788,
+        "end": 19.235
+      },
+      {
+        "text": "Alice",
+        "start": 19.247,
+        "end": 19.719
+      },
+      {
+        "text": "while",
+        "start": 19.796,
+        "end": 19.949
+      },
+      {
+        "text": "her",
+        "start": 19.962,
+        "end": 20.089
+      },
+      {
+        "text": "orders",
+        "start": 20.102,
+        "end": 20.408
+      },
+      {
+        "text": "exist",
+        "start": 20.408,
+        "end": 21.02
+      },
+      {
+        "text": "and",
+        "start": 21.492,
+        "end": 21.531
+      },
+      {
+        "text": "the",
+        "start": 21.543,
+        "end": 21.607
+      },
+      {
+        "text": "engine",
+        "start": 21.607,
+        "end": 22.041
+      },
+      {
+        "text": "stops",
+        "start": 22.054,
+        "end": 22.462
+      },
+      {
+        "text": "the",
+        "start": 22.462,
+        "end": 22.551
+      },
+      {
+        "text": "bug",
+        "start": 22.564,
+        "end": 22.844
+      },
+      {
+        "text": "before",
+        "start": 22.844,
+        "end": 23.265
+      },
+      {
+        "text": "bad",
+        "start": 23.278,
+        "end": 23.61
+      },
+      {
+        "text": "data",
+        "start": 23.622,
+        "end": 23.941
+      },
+      {
+        "text": "ever",
+        "start": 24.171,
+        "end": 24.375
+      },
+      {
+        "text": "lands",
+        "start": 24.375,
+        "end": 24.962
+      }
+    ],
+    "S02_B04": [
+      {
+        "text": "Put",
+        "start": 0.115,
+        "end": 0.242
+      },
+      {
+        "text": "together",
+        "start": 0.255,
+        "end": 0.778
+      },
+      {
+        "text": "your",
+        "start": 1.237,
+        "end": 1.352
+      },
+      {
+        "text": "schema",
+        "start": 1.365,
+        "end": 1.888
+      },
+      {
+        "text": "becomes",
+        "start": 1.888,
+        "end": 2.296
+      },
+      {
+        "text": "an",
+        "start": 2.296,
+        "end": 2.36
+      },
+      {
+        "text": "enforceable",
+        "start": 2.36,
+        "end": 3.048
+      },
+      {
+        "text": "data",
+        "start": 3.048,
+        "end": 3.329
+      },
+      {
+        "text": "contract",
+        "start": 3.342,
+        "end": 4.043
+      },
+      {
+        "text": "Constraints",
+        "start": 4.439,
+        "end": 4.911
+      },
+      {
+        "text": "like",
+        "start": 4.911,
+        "end": 5.089
+      },
+      {
+        "text": "NOT",
+        "start": 5.102,
+        "end": 5.459
+      },
+      {
+        "text": "NULL",
+        "start": 5.472,
+        "end": 5.842
+      },
+      {
+        "text": "UNIQUE",
+        "start": 6.301,
+        "end": 6.798
+      },
+      {
+        "text": "CHECK",
+        "start": 7.054,
+        "end": 7.436
+      },
+      {
+        "text": "and",
+        "start": 7.844,
+        "end": 7.908
+      },
+      {
+        "text": "FOREIGN",
+        "start": 7.908,
+        "end": 8.316
+      },
+      {
+        "text": "KEY",
+        "start": 8.329,
+        "end": 8.775
+      },
+      {
+        "text": "move",
+        "start": 8.954,
+        "end": 9.273
+      },
+      {
+        "text": "correctness",
+        "start": 9.286,
+        "end": 9.911
+      },
+      {
+        "text": "out",
+        "start": 9.923,
+        "end": 10.076
+      },
+      {
+        "text": "of",
+        "start": 10.077,
+        "end": 10.14
+      },
+      {
+        "text": "scattered",
+        "start": 10.14,
+        "end": 10.561
+      },
+      {
+        "text": "app",
+        "start": 10.574,
+        "end": 10.804
+      },
+      {
+        "text": "code",
+        "start": 10.816,
+        "end": 11.173
+      },
+      {
+        "text": "and",
+        "start": 11.467,
+        "end": 11.696
+      },
+      {
+        "text": "right",
+        "start": 11.696,
+        "end": 11.99
+      },
+      {
+        "text": "into",
+        "start": 12.003,
+        "end": 12.117
+      },
+      {
+        "text": "the",
+        "start": 12.117,
+        "end": 12.219
+      },
+      {
+        "text": "database",
+        "start": 12.219,
+        "end": 12.666
+      },
+      {
+        "text": "itself",
+        "start": 12.679,
+        "end": 13.265
+      },
+      {
+        "text": "so",
+        "start": 13.725,
+        "end": 13.916
+      },
+      {
+        "text": "every",
+        "start": 13.929,
+        "end": 14.235
+      },
+      {
+        "text": "service",
+        "start": 14.235,
+        "end": 14.63
+      },
+      {
+        "text": "reading",
+        "start": 14.63,
+        "end": 14.847
+      },
+      {
+        "text": "that",
+        "start": 14.847,
+        "end": 15.038
+      },
+      {
+        "text": "data",
+        "start": 15.038,
+        "end": 15.37
+      },
+      {
+        "text": "can",
+        "start": 15.459,
+        "end": 15.599
+      },
+      {
+        "text": "trust",
+        "start": 15.612,
+        "end": 16.046
+      },
+      {
+        "text": "it",
+        "start": 16.059,
+        "end": 16.199
+      }
+    ],
+    "S03_B01": [
+      {
+        "text": "Now",
+        "start": 0.089,
+        "end": 0.281
+      },
+      {
+        "text": "ask",
+        "start": 0.293,
+        "end": 0.727
+      },
+      {
+        "text": "why",
+        "start": 1.25,
+        "end": 1.39
+      },
+      {
+        "text": "split",
+        "start": 1.403,
+        "end": 1.709
+      },
+      {
+        "text": "our",
+        "start": 1.709,
+        "end": 1.862
+      },
+      {
+        "text": "bookstore",
+        "start": 1.862,
+        "end": 2.526
+      },
+      {
+        "text": "into",
+        "start": 2.538,
+        "end": 2.704
+      },
+      {
+        "text": "multiple",
+        "start": 2.704,
+        "end": 3.291
+      },
+      {
+        "text": "tables",
+        "start": 3.291,
+        "end": 3.661
+      },
+      {
+        "text": "at",
+        "start": 3.661,
+        "end": 3.724
+      },
+      {
+        "text": "all",
+        "start": 3.725,
+        "end": 4.018
+      },
+      {
+        "text": "Watch",
+        "start": 4.439,
+        "end": 4.707
+      },
+      {
+        "text": "what",
+        "start": 4.707,
+        "end": 4.834
+      },
+      {
+        "text": "happens",
+        "start": 4.847,
+        "end": 5.293
+      },
+      {
+        "text": "if",
+        "start": 5.293,
+        "end": 5.383
+      },
+      {
+        "text": "we",
+        "start": 5.383,
+        "end": 5.497
+      },
+      {
+        "text": "cram",
+        "start": 5.497,
+        "end": 6.046
+      },
+      {
+        "text": "everything",
+        "start": 6.237,
+        "end": 6.837
+      },
+      {
+        "text": "into",
+        "start": 6.85,
+        "end": 7.219
+      },
+      {
+        "text": "one",
+        "start": 7.309,
+        "end": 7.768
+      },
+      {
+        "text": "flat",
+        "start": 7.781,
+        "end": 8.138
+      },
+      {
+        "text": "spreadsheet",
+        "start": 8.138,
+        "end": 8.814
+      },
+      {
+        "text": "called",
+        "start": 8.954,
+        "end": 9.209
+      },
+      {
+        "text": "FlatOrders",
+        "start": 9.209,
+        "end": 10.038
+      },
+      {
+        "text": "Update",
+        "start": 10.459,
+        "end": 10.829
+      },
+      {
+        "text": "Alice's",
+        "start": 10.842,
+        "end": 11.327
+      },
+      {
+        "text": "email",
+        "start": 11.327,
+        "end": 11.837
+      },
+      {
+        "text": "on",
+        "start": 11.85,
+        "end": 12.028
+      },
+      {
+        "text": "one",
+        "start": 12.028,
+        "end": 12.334
+      },
+      {
+        "text": "row",
+        "start": 12.334,
+        "end": 12.768
+      },
+      {
+        "text": "and",
+        "start": 12.934,
+        "end": 13.036
+      },
+      {
+        "text": "forget",
+        "start": 13.036,
+        "end": 13.355
+      },
+      {
+        "text": "the",
+        "start": 13.367,
+        "end": 13.495
+      },
+      {
+        "text": "other",
+        "start": 13.495,
+        "end": 13.712
+      },
+      {
+        "text": "two",
+        "start": 13.712,
+        "end": 14.107
+      },
+      {
+        "text": "boom",
+        "start": 14.783,
+        "end": 15.179
+      },
+      {
+        "text": "an",
+        "start": 15.638,
+        "end": 15.727
+      },
+      {
+        "text": "update",
+        "start": 15.727,
+        "end": 16.084
+      },
+      {
+        "text": "anomaly",
+        "start": 16.097,
+        "end": 16.849
+      },
+      {
+        "text": "and",
+        "start": 17.054,
+        "end": 17.207
+      },
+      {
+        "text": "contradicting",
+        "start": 17.207,
+        "end": 17.895
+      },
+      {
+        "text": "facts",
+        "start": 17.895,
+        "end": 18.559
+      },
+      {
+        "text": "Try",
+        "start": 18.98,
+        "end": 19.171
+      },
+      {
+        "text": "adding",
+        "start": 19.184,
+        "end": 19.4
+      },
+      {
+        "text": "a",
+        "start": 19.401,
+        "end": 19.426
+      },
+      {
+        "text": "new",
+        "start": 19.439,
+        "end": 19.732
+      },
+      {
+        "text": "book",
+        "start": 19.745,
+        "end": 20.089
+      },
+      {
+        "text": "nobody",
+        "start": 20.102,
+        "end": 20.612
+      },
+      {
+        "text": "has",
+        "start": 20.625,
+        "end": 20.753
+      },
+      {
+        "text": "bought",
+        "start": 20.765,
+        "end": 21.071
+      },
+      {
+        "text": "yet",
+        "start": 21.071,
+        "end": 21.378
+      },
+      {
+        "text": "an",
+        "start": 21.798,
+        "end": 21.862
+      },
+      {
+        "text": "insert",
+        "start": 21.862,
+        "end": 22.321
+      },
+      {
+        "text": "anomaly",
+        "start": 22.321,
+        "end": 22.985
+      },
+      {
+        "text": "Delete",
+        "start": 23.406,
+        "end": 23.763
+      },
+      {
+        "text": "the",
+        "start": 23.776,
+        "end": 23.929
+      },
+      {
+        "text": "only",
+        "start": 23.992,
+        "end": 24.388
+      },
+      {
+        "text": "order",
+        "start": 24.401,
+        "end": 24.707
+      },
+      {
+        "text": "for",
+        "start": 24.707,
+        "end": 24.911
+      },
+      {
+        "text": "a",
+        "start": 24.911,
+        "end": 24.974
+      },
+      {
+        "text": "book",
+        "start": 24.987,
+        "end": 25.383
+      },
+      {
+        "text": "and",
+        "start": 25.829,
+        "end": 25.893
+      },
+      {
+        "text": "the",
+        "start": 25.893,
+        "end": 26.008
+      },
+      {
+        "text": "book",
+        "start": 26.02,
+        "end": 26.263
+      },
+      {
+        "text": "vanishes",
+        "start": 26.263,
+        "end": 26.811
+      },
+      {
+        "text": "completely",
+        "start": 26.811,
+        "end": 27.551
+      }
+    ],
+    "S03_B02": [
+      {
+        "text": "Normalization",
+        "start": 0.089,
+        "end": 0.957
+      },
+      {
+        "text": "is",
+        "start": 1.161,
+        "end": 1.288
+      },
+      {
+        "text": "the",
+        "start": 1.288,
+        "end": 1.39
+      },
+      {
+        "text": "step-by-step",
+        "start": 1.403,
+        "end": 2.245
+      },
+      {
+        "text": "cure",
+        "start": 2.258,
+        "end": 2.691
+      },
+      {
+        "text": "for",
+        "start": 2.883,
+        "end": 3.023
+      },
+      {
+        "text": "those",
+        "start": 3.036,
+        "end": 3.227
+      },
+      {
+        "text": "anomalies",
+        "start": 3.227,
+        "end": 3.98
+      },
+      {
+        "text": "First",
+        "start": 4.439,
+        "end": 4.694
+      },
+      {
+        "text": "Normal",
+        "start": 4.707,
+        "end": 5.038
+      },
+      {
+        "text": "Form",
+        "start": 5.038,
+        "end": 5.472
+      },
+      {
+        "text": "or",
+        "start": 5.995,
+        "end": 6.186
+      },
+      {
+        "text": "1NF",
+        "start": 6.301,
+        "end": 7.219
+      },
+      {
+        "text": "says",
+        "start": 7.602,
+        "end": 7.857
+      },
+      {
+        "text": "every",
+        "start": 7.87,
+        "end": 8.138
+      },
+      {
+        "text": "cell",
+        "start": 8.15,
+        "end": 8.52
+      },
+      {
+        "text": "must",
+        "start": 8.52,
+        "end": 8.801
+      },
+      {
+        "text": "hold",
+        "start": 8.801,
+        "end": 9.133
+      },
+      {
+        "text": "one",
+        "start": 9.145,
+        "end": 9.413
+      },
+      {
+        "text": "atomic",
+        "start": 9.426,
+        "end": 9.911
+      },
+      {
+        "text": "value",
+        "start": 9.911,
+        "end": 10.319
+      },
+      {
+        "text": "no",
+        "start": 10.931,
+        "end": 11.097
+      },
+      {
+        "text": "comma-separated",
+        "start": 11.11,
+        "end": 11.952
+      },
+      {
+        "text": "lists",
+        "start": 11.964,
+        "end": 12.258
+      },
+      {
+        "text": "like",
+        "start": 12.27,
+        "end": 12.411
+      },
+      {
+        "text": "Dune",
+        "start": 12.411,
+        "end": 12.755
+      },
+      {
+        "text": "1984",
+        "start": 13.24,
+        "end": 13.954
+      },
+      {
+        "text": "stuffed",
+        "start": 13.954,
+        "end": 14.4
+      },
+      {
+        "text": "inside",
+        "start": 14.413,
+        "end": 14.962
+      },
+      {
+        "text": "a",
+        "start": 14.962,
+        "end": 14.987
+      },
+      {
+        "text": "single",
+        "start": 15,
+        "end": 15.281
+      },
+      {
+        "text": "box",
+        "start": 15.293,
+        "end": 15.842
+      },
+      {
+        "text": "Breaking",
+        "start": 16.276,
+        "end": 16.62
+      },
+      {
+        "text": "repeating",
+        "start": 16.62,
+        "end": 17.079
+      },
+      {
+        "text": "items",
+        "start": 17.079,
+        "end": 17.436
+      },
+      {
+        "text": "into",
+        "start": 17.436,
+        "end": 17.576
+      },
+      {
+        "text": "separate",
+        "start": 17.577,
+        "end": 18.061
+      },
+      {
+        "text": "rows",
+        "start": 18.061,
+        "end": 18.546
+      },
+      {
+        "text": "makes",
+        "start": 18.827,
+        "end": 19.12
+      },
+      {
+        "text": "every",
+        "start": 19.286,
+        "end": 19.566
+      },
+      {
+        "text": "value",
+        "start": 19.566,
+        "end": 19.962
+      },
+      {
+        "text": "clean",
+        "start": 19.975,
+        "end": 20.434
+      },
+      {
+        "text": "searchable",
+        "start": 20.855,
+        "end": 21.429
+      },
+      {
+        "text": "and",
+        "start": 21.85,
+        "end": 21.952
+      },
+      {
+        "text": "unambiguous",
+        "start": 21.952,
+        "end": 22.997
+      }
+    ],
+    "S03_B03": [
+      {
+        "text": "Second",
+        "start": 0.089,
+        "end": 0.408
+      },
+      {
+        "text": "Normal",
+        "start": 0.408,
+        "end": 0.74
+      },
+      {
+        "text": "Form",
+        "start": 0.74,
+        "end": 1.186
+      },
+      {
+        "text": "or",
+        "start": 1.48,
+        "end": 1.824
+      },
+      {
+        "text": "2NF",
+        "start": 2.066,
+        "end": 3.15
+      },
+      {
+        "text": "tackles",
+        "start": 3.342,
+        "end": 3.801
+      },
+      {
+        "text": "composite",
+        "start": 3.801,
+        "end": 4.362
+      },
+      {
+        "text": "keys",
+        "start": 4.375,
+        "end": 4.923
+      },
+      {
+        "text": "When",
+        "start": 5.332,
+        "end": 5.421
+      },
+      {
+        "text": "a",
+        "start": 5.421,
+        "end": 5.485
+      },
+      {
+        "text": "row",
+        "start": 5.497,
+        "end": 6.033
+      },
+      {
+        "text": "is",
+        "start": 6.11,
+        "end": 6.263
+      },
+      {
+        "text": "uniquely",
+        "start": 6.276,
+        "end": 6.85
+      },
+      {
+        "text": "identified",
+        "start": 6.85,
+        "end": 7.589
+      },
+      {
+        "text": "by",
+        "start": 7.589,
+        "end": 7.73
+      },
+      {
+        "text": "both",
+        "start": 7.742,
+        "end": 8.278
+      },
+      {
+        "text": "order_id",
+        "start": 8.329,
+        "end": 9.464
+      },
+      {
+        "text": "and",
+        "start": 9.528,
+        "end": 9.668
+      },
+      {
+        "text": "book_id",
+        "start": 9.77,
+        "end": 10.74
+      },
+      {
+        "text": "the",
+        "start": 11.161,
+        "end": 11.263
+      },
+      {
+        "text": "book's",
+        "start": 11.263,
+        "end": 11.492
+      },
+      {
+        "text": "title",
+        "start": 11.492,
+        "end": 11.837
+      },
+      {
+        "text": "and",
+        "start": 11.837,
+        "end": 11.901
+      },
+      {
+        "text": "price",
+        "start": 11.913,
+        "end": 12.513
+      },
+      {
+        "text": "depend",
+        "start": 12.704,
+        "end": 13.074
+      },
+      {
+        "text": "only",
+        "start": 13.176,
+        "end": 13.469
+      },
+      {
+        "text": "on",
+        "start": 13.482,
+        "end": 13.661
+      },
+      {
+        "text": "book_id",
+        "start": 13.725,
+        "end": 14.694
+      },
+      {
+        "text": "just",
+        "start": 15.204,
+        "end": 15.395
+      },
+      {
+        "text": "part",
+        "start": 15.395,
+        "end": 15.548
+      },
+      {
+        "text": "of",
+        "start": 15.548,
+        "end": 15.587
+      },
+      {
+        "text": "the",
+        "start": 15.587,
+        "end": 15.651
+      },
+      {
+        "text": "key",
+        "start": 15.663,
+        "end": 16.008
+      },
+      {
+        "text": "Pulling",
+        "start": 16.454,
+        "end": 16.773
+      },
+      {
+        "text": "Books",
+        "start": 16.773,
+        "end": 17.117
+      },
+      {
+        "text": "into",
+        "start": 17.117,
+        "end": 17.372
+      },
+      {
+        "text": "its",
+        "start": 17.372,
+        "end": 17.513
+      },
+      {
+        "text": "own",
+        "start": 17.577,
+        "end": 17.87
+      },
+      {
+        "text": "table",
+        "start": 17.883,
+        "end": 18.291
+      },
+      {
+        "text": "eliminates",
+        "start": 18.291,
+        "end": 18.916
+      },
+      {
+        "text": "repeating",
+        "start": 18.929,
+        "end": 19.464
+      },
+      {
+        "text": "titles",
+        "start": 19.477,
+        "end": 20
+      },
+      {
+        "text": "across",
+        "start": 20.115,
+        "end": 20.574
+      },
+      {
+        "text": "thousands",
+        "start": 20.587,
+        "end": 21.161
+      },
+      {
+        "text": "of",
+        "start": 21.161,
+        "end": 21.237
+      },
+      {
+        "text": "orders",
+        "start": 21.237,
+        "end": 21.773
+      }
+    ],
+    "S03_B04": [
+      {
+        "text": "Third",
+        "start": 0.14,
+        "end": 0.383
+      },
+      {
+        "text": "Normal",
+        "start": 0.383,
+        "end": 0.727
+      },
+      {
+        "text": "Form",
+        "start": 0.727,
+        "end": 1.148
+      },
+      {
+        "text": "or",
+        "start": 1.62,
+        "end": 2.054
+      },
+      {
+        "text": "3NF",
+        "start": 2.283,
+        "end": 3.571
+      },
+      {
+        "text": "removes",
+        "start": 3.954,
+        "end": 4.439
+      },
+      {
+        "text": "transitive",
+        "start": 4.439,
+        "end": 5.064
+      },
+      {
+        "text": "dependencies",
+        "start": 5.064,
+        "end": 5.906
+      },
+      {
+        "text": "like",
+        "start": 6.135,
+        "end": 6.327
+      },
+      {
+        "text": "customer_city",
+        "start": 6.339,
+        "end": 7.755
+      },
+      {
+        "text": "sneaking",
+        "start": 8.048,
+        "end": 8.482
+      },
+      {
+        "text": "into",
+        "start": 8.482,
+        "end": 8.686
+      },
+      {
+        "text": "Orders",
+        "start": 8.699,
+        "end": 9.107
+      },
+      {
+        "text": "through",
+        "start": 9.298,
+        "end": 9.464
+      },
+      {
+        "text": "customer_id",
+        "start": 9.477,
+        "end": 10.804
+      },
+      {
+        "text": "Split",
+        "start": 11.212,
+        "end": 11.543
+      },
+      {
+        "text": "Customers",
+        "start": 11.556,
+        "end": 12.066
+      },
+      {
+        "text": "out",
+        "start": 12.066,
+        "end": 12.411
+      },
+      {
+        "text": "and",
+        "start": 12.883,
+        "end": 12.959
+      },
+      {
+        "text": "we",
+        "start": 12.972,
+        "end": 13.074
+      },
+      {
+        "text": "arrive",
+        "start": 13.087,
+        "end": 13.571
+      },
+      {
+        "text": "at",
+        "start": 13.584,
+        "end": 13.661
+      },
+      {
+        "text": "four",
+        "start": 13.661,
+        "end": 14.145
+      },
+      {
+        "text": "crisp",
+        "start": 14.145,
+        "end": 14.477
+      },
+      {
+        "text": "tables",
+        "start": 14.49,
+        "end": 15.077
+      },
+      {
+        "text": "Customers",
+        "start": 15.459,
+        "end": 16.161
+      },
+      {
+        "text": "Orders",
+        "start": 16.378,
+        "end": 16.964
+      },
+      {
+        "text": "OrderItems",
+        "start": 17.181,
+        "end": 17.997
+      },
+      {
+        "text": "and",
+        "start": 18.214,
+        "end": 18.329
+      },
+      {
+        "text": "Books",
+        "start": 18.342,
+        "end": 18.929
+      },
+      {
+        "text": "Database",
+        "start": 19.337,
+        "end": 19.847
+      },
+      {
+        "text": "designers",
+        "start": 19.847,
+        "end": 20.395
+      },
+      {
+        "text": "sum",
+        "start": 20.408,
+        "end": 20.561
+      },
+      {
+        "text": "up",
+        "start": 20.561,
+        "end": 20.689
+      },
+      {
+        "text": "3NF",
+        "start": 20.689,
+        "end": 21.9
+      },
+      {
+        "text": "with",
+        "start": 21.913,
+        "end": 22.079
+      },
+      {
+        "text": "an",
+        "start": 22.079,
+        "end": 22.194
+      },
+      {
+        "text": "oath",
+        "start": 22.207,
+        "end": 22.615
+      },
+      {
+        "text": "every",
+        "start": 23.1,
+        "end": 23.316
+      },
+      {
+        "text": "non-key",
+        "start": 23.316,
+        "end": 23.814
+      },
+      {
+        "text": "attribute",
+        "start": 23.827,
+        "end": 24.388
+      },
+      {
+        "text": "depends",
+        "start": 24.566,
+        "end": 24.949
+      },
+      {
+        "text": "on",
+        "start": 24.949,
+        "end": 25.025
+      },
+      {
+        "text": "the",
+        "start": 25.026,
+        "end": 25.089
+      },
+      {
+        "text": "key",
+        "start": 25.102,
+        "end": 25.485
+      },
+      {
+        "text": "the",
+        "start": 25.957,
+        "end": 26.033
+      },
+      {
+        "text": "whole",
+        "start": 26.033,
+        "end": 26.301
+      },
+      {
+        "text": "key",
+        "start": 26.301,
+        "end": 26.709
+      },
+      {
+        "text": "and",
+        "start": 26.977,
+        "end": 27.181
+      },
+      {
+        "text": "nothing",
+        "start": 27.181,
+        "end": 27.564
+      },
+      {
+        "text": "but",
+        "start": 27.577,
+        "end": 27.742
+      },
+      {
+        "text": "the",
+        "start": 27.742,
+        "end": 27.819
+      },
+      {
+        "text": "key",
+        "start": 27.819,
+        "end": 28.151
+      },
+      {
+        "text": "so",
+        "start": 28.776,
+        "end": 28.89
+      },
+      {
+        "text": "help",
+        "start": 28.89,
+        "end": 29.056
+      },
+      {
+        "text": "me",
+        "start": 29.056,
+        "end": 29.158
+      },
+      {
+        "text": "Codd",
+        "start": 29.171,
+        "end": 29.592
+      }
+    ],
+    "S04_B01": [
+      {
+        "text": "Splitting",
+        "start": 0.102,
+        "end": 0.561
+      },
+      {
+        "text": "data",
+        "start": 0.574,
+        "end": 1.059
+      },
+      {
+        "text": "cleanly",
+        "start": 1.276,
+        "end": 1.952
+      },
+      {
+        "text": "solves",
+        "start": 2.13,
+        "end": 2.538
+      },
+      {
+        "text": "anomalies",
+        "start": 2.538,
+        "end": 3.38
+      },
+      {
+        "text": "but",
+        "start": 3.622,
+        "end": 3.763
+      },
+      {
+        "text": "now",
+        "start": 3.763,
+        "end": 4.069
+      },
+      {
+        "text": "our",
+        "start": 4.082,
+        "end": 4.196
+      },
+      {
+        "text": "bookstore",
+        "start": 4.196,
+        "end": 4.732
+      },
+      {
+        "text": "facts",
+        "start": 4.732,
+        "end": 5.166
+      },
+      {
+        "text": "live",
+        "start": 5.166,
+        "end": 5.612
+      },
+      {
+        "text": "in",
+        "start": 5.778,
+        "end": 5.918
+      },
+      {
+        "text": "four",
+        "start": 5.931,
+        "end": 6.327
+      },
+      {
+        "text": "separate",
+        "start": 6.339,
+        "end": 6.735
+      },
+      {
+        "text": "tables",
+        "start": 6.735,
+        "end": 7.334
+      },
+      {
+        "text": "To",
+        "start": 7.742,
+        "end": 7.857
+      },
+      {
+        "text": "ask",
+        "start": 7.87,
+        "end": 8.265
+      },
+      {
+        "text": "real",
+        "start": 8.278,
+        "end": 8.546
+      },
+      {
+        "text": "questions",
+        "start": 8.546,
+        "end": 9.26
+      },
+      {
+        "text": "Codd",
+        "start": 9.554,
+        "end": 9.949
+      },
+      {
+        "text": "gave",
+        "start": 10.026,
+        "end": 10.255
+      },
+      {
+        "text": "us",
+        "start": 10.268,
+        "end": 10.395
+      },
+      {
+        "text": "Relational",
+        "start": 10.395,
+        "end": 10.893
+      },
+      {
+        "text": "Algebra",
+        "start": 10.893,
+        "end": 11.403
+      },
+      {
+        "text": "a",
+        "start": 11.85,
+        "end": 11.913
+      },
+      {
+        "text": "compact",
+        "start": 11.926,
+        "end": 12.538
+      },
+      {
+        "text": "set",
+        "start": 12.551,
+        "end": 12.781
+      },
+      {
+        "text": "of",
+        "start": 12.793,
+        "end": 12.857
+      },
+      {
+        "text": "mathematical",
+        "start": 12.87,
+        "end": 13.597
+      },
+      {
+        "text": "operators",
+        "start": 13.597,
+        "end": 14.171
+      },
+      {
+        "text": "that",
+        "start": 14.184,
+        "end": 14.311
+      },
+      {
+        "text": "take",
+        "start": 14.324,
+        "end": 14.541
+      },
+      {
+        "text": "relations",
+        "start": 14.541,
+        "end": 15.217
+      },
+      {
+        "text": "as",
+        "start": 15.344,
+        "end": 15.536
+      },
+      {
+        "text": "input",
+        "start": 15.651,
+        "end": 16.122
+      },
+      {
+        "text": "and",
+        "start": 16.531,
+        "end": 16.709
+      },
+      {
+        "text": "always",
+        "start": 16.773,
+        "end": 17.181
+      },
+      {
+        "text": "return",
+        "start": 17.181,
+        "end": 17.526
+      },
+      {
+        "text": "a",
+        "start": 17.526,
+        "end": 17.577
+      },
+      {
+        "text": "brand-new",
+        "start": 17.589,
+        "end": 18.099
+      },
+      {
+        "text": "relation",
+        "start": 18.1,
+        "end": 18.61
+      },
+      {
+        "text": "as",
+        "start": 18.61,
+        "end": 18.75
+      },
+      {
+        "text": "output",
+        "start": 18.763,
+        "end": 19.273
+      },
+      {
+        "text": "so",
+        "start": 19.566,
+        "end": 19.758
+      },
+      {
+        "text": "operations",
+        "start": 19.77,
+        "end": 20.421
+      },
+      {
+        "text": "snap",
+        "start": 20.434,
+        "end": 20.893
+      },
+      {
+        "text": "together",
+        "start": 20.906,
+        "end": 21.327
+      },
+      {
+        "text": "cleanly",
+        "start": 21.327,
+        "end": 21.849
+      }
+    ],
+    "S04_B02": [
+      {
+        "text": "Two",
+        "start": 0.102,
+        "end": 0.281
+      },
+      {
+        "text": "workhorse",
+        "start": 0.281,
+        "end": 0.804
+      },
+      {
+        "text": "operators",
+        "start": 0.804,
+        "end": 1.365
+      },
+      {
+        "text": "handle",
+        "start": 1.365,
+        "end": 1.773
+      },
+      {
+        "text": "filtering",
+        "start": 1.773,
+        "end": 2.487
+      },
+      {
+        "text": "and",
+        "start": 2.653,
+        "end": 2.73
+      },
+      {
+        "text": "shaping",
+        "start": 2.742,
+        "end": 3.278
+      },
+      {
+        "text": "Selection",
+        "start": 3.699,
+        "end": 4.299
+      },
+      {
+        "text": "written",
+        "start": 4.566,
+        "end": 4.923
+      },
+      {
+        "text": "with",
+        "start": 4.923,
+        "end": 5.102
+      },
+      {
+        "text": "sigma",
+        "start": 5.102,
+        "end": 5.765
+      },
+      {
+        "text": "and",
+        "start": 6.186,
+        "end": 6.326
+      },
+      {
+        "text": "spelled",
+        "start": 6.339,
+        "end": 6.875
+      },
+      {
+        "text": "WHERE",
+        "start": 6.888,
+        "end": 7.041
+      },
+      {
+        "text": "in",
+        "start": 7.041,
+        "end": 7.168
+      },
+      {
+        "text": "SQL",
+        "start": 7.168,
+        "end": 7.832
+      },
+      {
+        "text": "slices",
+        "start": 8.265,
+        "end": 8.878
+      },
+      {
+        "text": "horizontally",
+        "start": 8.89,
+        "end": 9.745
+      },
+      {
+        "text": "keeping",
+        "start": 10.013,
+        "end": 10.37
+      },
+      {
+        "text": "only",
+        "start": 10.383,
+        "end": 10.702
+      },
+      {
+        "text": "rows",
+        "start": 10.702,
+        "end": 11.084
+      },
+      {
+        "text": "matching",
+        "start": 11.084,
+        "end": 11.594
+      },
+      {
+        "text": "a",
+        "start": 11.607,
+        "end": 11.658
+      },
+      {
+        "text": "condition",
+        "start": 11.671,
+        "end": 12.207
+      },
+      {
+        "text": "like",
+        "start": 12.526,
+        "end": 12.717
+      },
+      {
+        "text": "total",
+        "start": 12.73,
+        "end": 13.202
+      },
+      {
+        "text": "over",
+        "start": 13.202,
+        "end": 13.38
+      },
+      {
+        "text": "fifty",
+        "start": 13.38,
+        "end": 13.724
+      },
+      {
+        "text": "dollars",
+        "start": 13.737,
+        "end": 14.35
+      },
+      {
+        "text": "Projection",
+        "start": 14.77,
+        "end": 15.408
+      },
+      {
+        "text": "written",
+        "start": 15.638,
+        "end": 16.008
+      },
+      {
+        "text": "with",
+        "start": 16.02,
+        "end": 16.186
+      },
+      {
+        "text": "pi",
+        "start": 16.186,
+        "end": 16.658
+      },
+      {
+        "text": "or",
+        "start": 17.13,
+        "end": 17.283
+      },
+      {
+        "text": "SELECT",
+        "start": 17.283,
+        "end": 17.806
+      },
+      {
+        "text": "slices",
+        "start": 18.24,
+        "end": 18.75
+      },
+      {
+        "text": "vertically",
+        "start": 18.75,
+        "end": 19.286
+      },
+      {
+        "text": "keeping",
+        "start": 19.707,
+        "end": 20.013
+      },
+      {
+        "text": "just",
+        "start": 20.013,
+        "end": 20.217
+      },
+      {
+        "text": "the",
+        "start": 20.217,
+        "end": 20.306
+      },
+      {
+        "text": "columns",
+        "start": 20.306,
+        "end": 20.702
+      },
+      {
+        "text": "you",
+        "start": 20.702,
+        "end": 20.829
+      },
+      {
+        "text": "actually",
+        "start": 20.842,
+        "end": 21.25
+      },
+      {
+        "text": "need",
+        "start": 21.25,
+        "end": 21.62
+      }
+    ],
+    "S04_B03": [
+      {
+        "text": "To",
+        "start": 0.102,
+        "end": 0.153
+      },
+      {
+        "text": "stitch",
+        "start": 0.166,
+        "end": 0.459
+      },
+      {
+        "text": "tables",
+        "start": 0.459,
+        "end": 0.791
+      },
+      {
+        "text": "back",
+        "start": 0.804,
+        "end": 1.059
+      },
+      {
+        "text": "together",
+        "start": 1.071,
+        "end": 1.531
+      },
+      {
+        "text": "we",
+        "start": 1.773,
+        "end": 1.913
+      },
+      {
+        "text": "use",
+        "start": 1.913,
+        "end": 2.207
+      },
+      {
+        "text": "JOIN",
+        "start": 2.207,
+        "end": 2.628
+      },
+      {
+        "text": "Matching",
+        "start": 3.01,
+        "end": 3.406
+      },
+      {
+        "text": "Customers.id",
+        "start": 3.406,
+        "end": 4.605
+      },
+      {
+        "text": "to",
+        "start": 4.719,
+        "end": 4.847
+      },
+      {
+        "text": "Orders",
+        "start": 4.86,
+        "end": 5.306
+      },
+      {
+        "text": ".",
+        "start": 5.319,
+        "end": 5.459
+      },
+      {
+        "text": "customer_id",
+        "start": 5.472,
+        "end": 6.594
+      },
+      {
+        "text": "pairs",
+        "start": 6.594,
+        "end": 6.99
+      },
+      {
+        "text": "each",
+        "start": 7.156,
+        "end": 7.347
+      },
+      {
+        "text": "buyer",
+        "start": 7.36,
+        "end": 7.691
+      },
+      {
+        "text": "with",
+        "start": 7.691,
+        "end": 7.793
+      },
+      {
+        "text": "their",
+        "start": 7.793,
+        "end": 7.934
+      },
+      {
+        "text": "purchases",
+        "start": 7.934,
+        "end": 8.648
+      },
+      {
+        "text": "With",
+        "start": 9.082,
+        "end": 9.209
+      },
+      {
+        "text": "an",
+        "start": 9.209,
+        "end": 9.311
+      },
+      {
+        "text": "INNER",
+        "start": 9.324,
+        "end": 9.566
+      },
+      {
+        "text": "JOIN",
+        "start": 9.579,
+        "end": 10.025
+      },
+      {
+        "text": "only",
+        "start": 10.548,
+        "end": 10.816
+      },
+      {
+        "text": "customers",
+        "start": 10.829,
+        "end": 11.352
+      },
+      {
+        "text": "who",
+        "start": 11.365,
+        "end": 11.492
+      },
+      {
+        "text": "actually",
+        "start": 11.505,
+        "end": 11.849
+      },
+      {
+        "text": "placed",
+        "start": 11.85,
+        "end": 12.296
+      },
+      {
+        "text": "orders",
+        "start": 12.296,
+        "end": 12.538
+      },
+      {
+        "text": "appear",
+        "start": 12.538,
+        "end": 13.048
+      },
+      {
+        "text": "Switch",
+        "start": 13.431,
+        "end": 13.712
+      },
+      {
+        "text": "to",
+        "start": 13.712,
+        "end": 13.865
+      },
+      {
+        "text": "a",
+        "start": 13.865,
+        "end": 13.954
+      },
+      {
+        "text": "LEFT",
+        "start": 13.954,
+        "end": 14.324
+      },
+      {
+        "text": "JOIN",
+        "start": 14.337,
+        "end": 14.809
+      },
+      {
+        "text": "and",
+        "start": 15.179,
+        "end": 15.293
+      },
+      {
+        "text": "even",
+        "start": 15.293,
+        "end": 15.485
+      },
+      {
+        "text": "a",
+        "start": 15.485,
+        "end": 15.548
+      },
+      {
+        "text": "brand-new",
+        "start": 15.548,
+        "end": 16.097
+      },
+      {
+        "text": "customer",
+        "start": 16.097,
+        "end": 16.582
+      },
+      {
+        "text": "with",
+        "start": 16.582,
+        "end": 16.735
+      },
+      {
+        "text": "zero",
+        "start": 16.735,
+        "end": 17.168
+      },
+      {
+        "text": "orders",
+        "start": 17.181,
+        "end": 17.538
+      },
+      {
+        "text": "stays",
+        "start": 17.538,
+        "end": 18.138
+      },
+      {
+        "text": "in",
+        "start": 18.151,
+        "end": 18.24
+      },
+      {
+        "text": "the",
+        "start": 18.24,
+        "end": 18.304
+      },
+      {
+        "text": "result",
+        "start": 18.316,
+        "end": 18.763
+      },
+      {
+        "text": "filled",
+        "start": 19.247,
+        "end": 19.605
+      },
+      {
+        "text": "gracefully",
+        "start": 19.605,
+        "end": 20.319
+      },
+      {
+        "text": "with",
+        "start": 20.332,
+        "end": 20.523
+      },
+      {
+        "text": "NULL",
+        "start": 20.523,
+        "end": 20.969
+      }
+    ],
+    "S04_B04": [
+      {
+        "text": "In 1974",
+        "start": 0.089,
+        "end": 1.441
+      },
+      {
+        "text": "Donald",
+        "start": 1.696,
+        "end": 2.041
+      },
+      {
+        "text": "Chamberlin",
+        "start": 2.041,
+        "end": 2.628
+      },
+      {
+        "text": "and",
+        "start": 2.64,
+        "end": 2.781
+      },
+      {
+        "text": "Raymond",
+        "start": 2.793,
+        "end": 3.151
+      },
+      {
+        "text": "Boyce",
+        "start": 3.151,
+        "end": 3.482
+      },
+      {
+        "text": "turned",
+        "start": 3.495,
+        "end": 3.839
+      },
+      {
+        "text": "that",
+        "start": 3.839,
+        "end": 4.005
+      },
+      {
+        "text": "algebra",
+        "start": 4.018,
+        "end": 4.668
+      },
+      {
+        "text": "into",
+        "start": 4.707,
+        "end": 4.936
+      },
+      {
+        "text": "SQL",
+        "start": 4.936,
+        "end": 5.497
+      },
+      {
+        "text": "originally",
+        "start": 5.969,
+        "end": 6.531
+      },
+      {
+        "text": "called",
+        "start": 6.531,
+        "end": 6.875
+      },
+      {
+        "text": "SEQUEL",
+        "start": 6.888,
+        "end": 7.513
+      },
+      {
+        "text": "Its",
+        "start": 7.908,
+        "end": 8.036
+      },
+      {
+        "text": "superpower",
+        "start": 8.036,
+        "end": 8.839
+      },
+      {
+        "text": "is",
+        "start": 8.852,
+        "end": 8.98
+      },
+      {
+        "text": "being",
+        "start": 8.98,
+        "end": 9.273
+      },
+      {
+        "text": "declarative",
+        "start": 9.273,
+        "end": 10.025
+      },
+      {
+        "text": "you",
+        "start": 10.459,
+        "end": 10.612
+      },
+      {
+        "text": "describe",
+        "start": 10.612,
+        "end": 11.186
+      },
+      {
+        "text": "what",
+        "start": 11.199,
+        "end": 11.327
+      },
+      {
+        "text": "result",
+        "start": 11.327,
+        "end": 11.709
+      },
+      {
+        "text": "you",
+        "start": 11.709,
+        "end": 11.837
+      },
+      {
+        "text": "want",
+        "start": 11.85,
+        "end": 12.27
+      },
+      {
+        "text": "not",
+        "start": 12.564,
+        "end": 12.832
+      },
+      {
+        "text": "the",
+        "start": 12.844,
+        "end": 12.934
+      },
+      {
+        "text": "loops",
+        "start": 12.934,
+        "end": 13.227
+      },
+      {
+        "text": "to",
+        "start": 13.227,
+        "end": 13.304
+      },
+      {
+        "text": "fetch",
+        "start": 13.304,
+        "end": 13.673
+      },
+      {
+        "text": "it",
+        "start": 13.673,
+        "end": 13.839
+      },
+      {
+        "text": "Behind",
+        "start": 14.26,
+        "end": 14.541
+      },
+      {
+        "text": "the",
+        "start": 14.541,
+        "end": 14.605
+      },
+      {
+        "text": "scenes",
+        "start": 14.605,
+        "end": 15.217
+      },
+      {
+        "text": "a",
+        "start": 15.421,
+        "end": 15.485
+      },
+      {
+        "text": "cost-based",
+        "start": 15.497,
+        "end": 16.25
+      },
+      {
+        "text": "query",
+        "start": 16.25,
+        "end": 16.684
+      },
+      {
+        "text": "optimizer",
+        "start": 16.696,
+        "end": 17.487
+      },
+      {
+        "text": "translates",
+        "start": 17.691,
+        "end": 18.508
+      },
+      {
+        "text": "your",
+        "start": 18.686,
+        "end": 18.941
+      },
+      {
+        "text": "SQL",
+        "start": 18.941,
+        "end": 19.566
+      },
+      {
+        "text": "into",
+        "start": 19.745,
+        "end": 19.872
+      },
+      {
+        "text": "the",
+        "start": 19.872,
+        "end": 19.962
+      },
+      {
+        "text": "fastest",
+        "start": 19.975,
+        "end": 20.702
+      },
+      {
+        "text": "execution",
+        "start": 20.791,
+        "end": 21.365
+      },
+      {
+        "text": "plan",
+        "start": 21.365,
+        "end": 21.862
+      },
+      {
+        "text": "automatically",
+        "start": 22.054,
+        "end": 22.793
+      }
+    ],
+    "S05_B01": [
+      {
+        "text": "Now",
+        "start": 0.089,
+        "end": 0.268
+      },
+      {
+        "text": "peek",
+        "start": 0.497,
+        "end": 0.714
+      },
+      {
+        "text": "under",
+        "start": 0.714,
+        "end": 0.842
+      },
+      {
+        "text": "the",
+        "start": 0.842,
+        "end": 0.906
+      },
+      {
+        "text": "hood",
+        "start": 0.906,
+        "end": 1.225
+      },
+      {
+        "text": "When",
+        "start": 1.645,
+        "end": 1.722
+      },
+      {
+        "text": "our",
+        "start": 1.722,
+        "end": 1.837
+      },
+      {
+        "text": "bookstore",
+        "start": 1.837,
+        "end": 2.334
+      },
+      {
+        "text": "grows",
+        "start": 2.347,
+        "end": 2.819
+      },
+      {
+        "text": "to",
+        "start": 2.832,
+        "end": 2.959
+      },
+      {
+        "text": "ten",
+        "start": 2.972,
+        "end": 3.342
+      },
+      {
+        "text": "million",
+        "start": 3.355,
+        "end": 3.763
+      },
+      {
+        "text": "orders",
+        "start": 3.763,
+        "end": 4.311
+      },
+      {
+        "text": "finding",
+        "start": 4.579,
+        "end": 5
+      },
+      {
+        "text": "Alice's",
+        "start": 5,
+        "end": 5.472
+      },
+      {
+        "text": "latest",
+        "start": 5.472,
+        "end": 5.906
+      },
+      {
+        "text": "purchase",
+        "start": 5.906,
+        "end": 6.378
+      },
+      {
+        "text": "by",
+        "start": 6.39,
+        "end": 6.556
+      },
+      {
+        "text": "reading",
+        "start": 6.556,
+        "end": 6.964
+      },
+      {
+        "text": "every",
+        "start": 7.105,
+        "end": 7.462
+      },
+      {
+        "text": "single",
+        "start": 7.475,
+        "end": 7.844
+      },
+      {
+        "text": "row",
+        "start": 7.857,
+        "end": 8.227
+      },
+      {
+        "text": "a",
+        "start": 8.699,
+        "end": 8.763
+      },
+      {
+        "text": "full",
+        "start": 8.763,
+        "end": 9.26
+      },
+      {
+        "text": "table",
+        "start": 9.273,
+        "end": 9.592
+      },
+      {
+        "text": "scan",
+        "start": 9.592,
+        "end": 10.077
+      },
+      {
+        "text": "scales",
+        "start": 10.395,
+        "end": 10.855
+      },
+      {
+        "text": "linearly",
+        "start": 10.855,
+        "end": 11.505
+      },
+      {
+        "text": "with",
+        "start": 11.518,
+        "end": 11.684
+      },
+      {
+        "text": "data",
+        "start": 11.696,
+        "end": 11.951
+      },
+      {
+        "text": "size",
+        "start": 11.952,
+        "end": 12.577
+      },
+      {
+        "text": "Waiting",
+        "start": 12.985,
+        "end": 13.265
+      },
+      {
+        "text": "seconds",
+        "start": 13.265,
+        "end": 13.763
+      },
+      {
+        "text": "for",
+        "start": 13.98,
+        "end": 14.12
+      },
+      {
+        "text": "a",
+        "start": 14.12,
+        "end": 14.158
+      },
+      {
+        "text": "single",
+        "start": 14.158,
+        "end": 14.528
+      },
+      {
+        "text": "lookup",
+        "start": 14.541,
+        "end": 14.949
+      },
+      {
+        "text": "would",
+        "start": 15.077,
+        "end": 15.23
+      },
+      {
+        "text": "bring",
+        "start": 15.242,
+        "end": 15.612
+      },
+      {
+        "text": "any",
+        "start": 15.778,
+        "end": 16.059
+      },
+      {
+        "text": "app",
+        "start": 16.059,
+        "end": 16.416
+      },
+      {
+        "text": "to",
+        "start": 16.492,
+        "end": 16.633
+      },
+      {
+        "text": "its",
+        "start": 16.645,
+        "end": 16.773
+      },
+      {
+        "text": "knees",
+        "start": 16.786,
+        "end": 17.372
+      }
+    ],
+    "S05_B02": [
+      {
+        "text": "That's",
+        "start": 0.115,
+        "end": 0.281
+      },
+      {
+        "text": "why",
+        "start": 0.281,
+        "end": 0.459
+      },
+      {
+        "text": "databases",
+        "start": 0.459,
+        "end": 1.135
+      },
+      {
+        "text": "build",
+        "start": 1.148,
+        "end": 1.492
+      },
+      {
+        "text": "B-plus-tree",
+        "start": 1.62,
+        "end": 2.321
+      },
+      {
+        "text": "indexes",
+        "start": 2.321,
+        "end": 3.023
+      },
+      {
+        "text": "Instead",
+        "start": 3.418,
+        "end": 3.737
+      },
+      {
+        "text": "of",
+        "start": 3.737,
+        "end": 3.801
+      },
+      {
+        "text": "scanning",
+        "start": 3.801,
+        "end": 4.349
+      },
+      {
+        "text": "ten",
+        "start": 4.477,
+        "end": 4.872
+      },
+      {
+        "text": "million",
+        "start": 4.885,
+        "end": 5.332
+      },
+      {
+        "text": "rows",
+        "start": 5.332,
+        "end": 5.906
+      },
+      {
+        "text": "the",
+        "start": 6.148,
+        "end": 6.237
+      },
+      {
+        "text": "engine",
+        "start": 6.25,
+        "end": 6.582
+      },
+      {
+        "text": "hops",
+        "start": 6.582,
+        "end": 6.888
+      },
+      {
+        "text": "from",
+        "start": 6.888,
+        "end": 6.99
+      },
+      {
+        "text": "a",
+        "start": 6.99,
+        "end": 7.028
+      },
+      {
+        "text": "root",
+        "start": 7.028,
+        "end": 7.334
+      },
+      {
+        "text": "page",
+        "start": 7.334,
+        "end": 7.806
+      },
+      {
+        "text": "through",
+        "start": 7.972,
+        "end": 8.202
+      },
+      {
+        "text": "one",
+        "start": 8.202,
+        "end": 8.495
+      },
+      {
+        "text": "internal",
+        "start": 8.495,
+        "end": 8.878
+      },
+      {
+        "text": "page",
+        "start": 8.89,
+        "end": 9.324
+      },
+      {
+        "text": "straight",
+        "start": 9.528,
+        "end": 9.898
+      },
+      {
+        "text": "to",
+        "start": 9.911,
+        "end": 10.013
+      },
+      {
+        "text": "the",
+        "start": 10.013,
+        "end": 10.102
+      },
+      {
+        "text": "target",
+        "start": 10.102,
+        "end": 10.51
+      },
+      {
+        "text": "leaf",
+        "start": 10.523,
+        "end": 10.918
+      },
+      {
+        "text": "just",
+        "start": 11.403,
+        "end": 11.62
+      },
+      {
+        "text": "three",
+        "start": 11.62,
+        "end": 12.054
+      },
+      {
+        "text": "or",
+        "start": 12.143,
+        "end": 12.296
+      },
+      {
+        "text": "four",
+        "start": 12.296,
+        "end": 12.628
+      },
+      {
+        "text": "disk",
+        "start": 12.628,
+        "end": 12.87
+      },
+      {
+        "text": "page",
+        "start": 12.883,
+        "end": 13.227
+      },
+      {
+        "text": "reads",
+        "start": 13.227,
+        "end": 13.724
+      },
+      {
+        "text": "in",
+        "start": 13.878,
+        "end": 14.056
+      },
+      {
+        "text": "logarithmic",
+        "start": 14.056,
+        "end": 14.63
+      },
+      {
+        "text": "time",
+        "start": 14.63,
+        "end": 14.974
+      },
+      {
+        "text": "Better",
+        "start": 15.383,
+        "end": 15.638
+      },
+      {
+        "text": "yet",
+        "start": 15.638,
+        "end": 15.969
+      },
+      {
+        "text": "leaf",
+        "start": 16.378,
+        "end": 16.735
+      },
+      {
+        "text": "pages",
+        "start": 16.735,
+        "end": 17.334
+      },
+      {
+        "text": "link",
+        "start": 17.334,
+        "end": 17.628
+      },
+      {
+        "text": "sideways",
+        "start": 17.628,
+        "end": 18.431
+      },
+      {
+        "text": "to",
+        "start": 18.444,
+        "end": 18.546
+      },
+      {
+        "text": "each",
+        "start": 18.546,
+        "end": 18.788
+      },
+      {
+        "text": "other",
+        "start": 18.788,
+        "end": 19.069
+      },
+      {
+        "text": "turning",
+        "start": 19.477,
+        "end": 19.86
+      },
+      {
+        "text": "date-range",
+        "start": 19.987,
+        "end": 20.561
+      },
+      {
+        "text": "queries",
+        "start": 20.561,
+        "end": 21.237
+      },
+      {
+        "text": "into",
+        "start": 21.327,
+        "end": 21.569
+      },
+      {
+        "text": "effortless",
+        "start": 21.735,
+        "end": 22.232
+      },
+      {
+        "text": "linear",
+        "start": 22.245,
+        "end": 22.615
+      },
+      {
+        "text": "glides",
+        "start": 22.615,
+        "end": 23.304
+      }
+    ],
+    "S05_B03": [
+      {
+        "text": "Speed",
+        "start": 0.102,
+        "end": 0.37
+      },
+      {
+        "text": "alone",
+        "start": 0.383,
+        "end": 0.791
+      },
+      {
+        "text": "isn't",
+        "start": 0.906,
+        "end": 1.135
+      },
+      {
+        "text": "enough",
+        "start": 1.135,
+        "end": 1.556
+      },
+      {
+        "text": "if",
+        "start": 1.658,
+        "end": 1.747
+      },
+      {
+        "text": "the",
+        "start": 1.747,
+        "end": 1.837
+      },
+      {
+        "text": "data",
+        "start": 1.837,
+        "end": 2.334
+      },
+      {
+        "text": "turns",
+        "start": 2.5,
+        "end": 2.793
+      },
+      {
+        "text": "corrupt",
+        "start": 2.793,
+        "end": 3.316
+      },
+      {
+        "text": "Imagine",
+        "start": 3.699,
+        "end": 4.171
+      },
+      {
+        "text": "two",
+        "start": 4.184,
+        "end": 4.439
+      },
+      {
+        "text": "shoppers",
+        "start": 4.439,
+        "end": 4.949
+      },
+      {
+        "text": "hitting",
+        "start": 4.962,
+        "end": 5.217
+      },
+      {
+        "text": "Buy",
+        "start": 5.23,
+        "end": 5.395
+      },
+      {
+        "text": "on",
+        "start": 5.395,
+        "end": 5.523
+      },
+      {
+        "text": "the",
+        "start": 5.523,
+        "end": 5.599
+      },
+      {
+        "text": "last",
+        "start": 5.6,
+        "end": 6.033
+      },
+      {
+        "text": "signed",
+        "start": 6.033,
+        "end": 6.314
+      },
+      {
+        "text": "copy",
+        "start": 6.314,
+        "end": 6.684
+      },
+      {
+        "text": "of",
+        "start": 6.684,
+        "end": 6.786
+      },
+      {
+        "text": "Dune",
+        "start": 6.786,
+        "end": 7.156
+      },
+      {
+        "text": "at",
+        "start": 7.283,
+        "end": 7.398
+      },
+      {
+        "text": "the",
+        "start": 7.411,
+        "end": 7.474
+      },
+      {
+        "text": "exact",
+        "start": 7.475,
+        "end": 7.972
+      },
+      {
+        "text": "same",
+        "start": 7.972,
+        "end": 8.265
+      },
+      {
+        "text": "millisecond",
+        "start": 8.278,
+        "end": 8.929
+      },
+      {
+        "text": "or",
+        "start": 9.35,
+        "end": 9.49
+      },
+      {
+        "text": "the",
+        "start": 9.49,
+        "end": 9.579
+      },
+      {
+        "text": "power",
+        "start": 9.579,
+        "end": 10
+      },
+      {
+        "text": "cord",
+        "start": 10.013,
+        "end": 10.293
+      },
+      {
+        "text": "yanking",
+        "start": 10.293,
+        "end": 10.74
+      },
+      {
+        "text": "out",
+        "start": 10.753,
+        "end": 10.906
+      },
+      {
+        "text": "halfway",
+        "start": 10.918,
+        "end": 11.684
+      },
+      {
+        "text": "through",
+        "start": 11.939,
+        "end": 12.117
+      },
+      {
+        "text": "transferring",
+        "start": 12.117,
+        "end": 12.781
+      },
+      {
+        "text": "fifty",
+        "start": 12.793,
+        "end": 13.151
+      },
+      {
+        "text": "dollars",
+        "start": 13.163,
+        "end": 13.508
+      },
+      {
+        "text": "from",
+        "start": 13.52,
+        "end": 13.686
+      },
+      {
+        "text": "Alice's",
+        "start": 13.699,
+        "end": 14.107
+      },
+      {
+        "text": "account",
+        "start": 14.107,
+        "end": 14.426
+      },
+      {
+        "text": "to",
+        "start": 14.426,
+        "end": 14.477
+      },
+      {
+        "text": "Bob's",
+        "start": 14.49,
+        "end": 15.089
+      }
+    ],
+    "S05_B04": [
+      {
+        "text": "Transactions",
+        "start": 0.089,
+        "end": 0.689
+      },
+      {
+        "text": "protect",
+        "start": 0.689,
+        "end": 1.161
+      },
+      {
+        "text": "you",
+        "start": 1.161,
+        "end": 1.378
+      },
+      {
+        "text": "with",
+        "start": 1.556,
+        "end": 1.722
+      },
+      {
+        "text": "four",
+        "start": 1.735,
+        "end": 2.117
+      },
+      {
+        "text": "guarantees",
+        "start": 2.13,
+        "end": 2.997
+      },
+      {
+        "text": "called",
+        "start": 3.189,
+        "end": 3.533
+      },
+      {
+        "text": "ACID",
+        "start": 3.648,
+        "end": 4.158
+      },
+      {
+        "text": "Atomicity",
+        "start": 4.554,
+        "end": 5.268
+      },
+      {
+        "text": "means",
+        "start": 5.37,
+        "end": 5.816
+      },
+      {
+        "text": "all-or-nothing",
+        "start": 5.893,
+        "end": 6.62
+      },
+      {
+        "text": "crash",
+        "start": 7.066,
+        "end": 7.449
+      },
+      {
+        "text": "mid-transfer",
+        "start": 7.449,
+        "end": 8.342
+      },
+      {
+        "text": "and",
+        "start": 8.508,
+        "end": 8.546
+      },
+      {
+        "text": "the",
+        "start": 8.546,
+        "end": 8.648
+      },
+      {
+        "text": "database",
+        "start": 8.648,
+        "end": 9.158
+      },
+      {
+        "text": "rolls",
+        "start": 9.158,
+        "end": 9.477
+      },
+      {
+        "text": "back",
+        "start": 9.49,
+        "end": 9.898
+      },
+      {
+        "text": "completely",
+        "start": 9.898,
+        "end": 10.561
+      },
+      {
+        "text": "Consistency",
+        "start": 10.969,
+        "end": 11.709
+      },
+      {
+        "text": "ensures",
+        "start": 11.709,
+        "end": 12.27
+      },
+      {
+        "text": "rules",
+        "start": 12.283,
+        "end": 12.717
+      },
+      {
+        "text": "like",
+        "start": 12.717,
+        "end": 12.921
+      },
+      {
+        "text": "non-negative",
+        "start": 12.921,
+        "end": 13.648
+      },
+      {
+        "text": "balances",
+        "start": 13.648,
+        "end": 14.426
+      },
+      {
+        "text": "always",
+        "start": 14.554,
+        "end": 14.949
+      },
+      {
+        "text": "hold",
+        "start": 14.949,
+        "end": 15.37
+      },
+      {
+        "text": "Isolation",
+        "start": 15.778,
+        "end": 16.467
+      },
+      {
+        "text": "uses",
+        "start": 16.467,
+        "end": 17.066
+      },
+      {
+        "text": "MVCC",
+        "start": 17.156,
+        "end": 17.972
+      },
+      {
+        "text": "snapshots",
+        "start": 17.985,
+        "end": 18.916
+      },
+      {
+        "text": "or",
+        "start": 19.069,
+        "end": 19.196
+      },
+      {
+        "text": "locks",
+        "start": 19.196,
+        "end": 19.732
+      },
+      {
+        "text": "so",
+        "start": 19.975,
+        "end": 20.204
+      },
+      {
+        "text": "concurrent",
+        "start": 20.204,
+        "end": 20.676
+      },
+      {
+        "text": "queries",
+        "start": 20.676,
+        "end": 21.301
+      },
+      {
+        "text": "don't",
+        "start": 21.378,
+        "end": 21.607
+      },
+      {
+        "text": "see",
+        "start": 21.607,
+        "end": 21.913
+      },
+      {
+        "text": "half-finished",
+        "start": 21.913,
+        "end": 22.704
+      },
+      {
+        "text": "edits",
+        "start": 22.717,
+        "end": 23.214
+      },
+      {
+        "text": "And",
+        "start": 23.635,
+        "end": 23.724
+      },
+      {
+        "text": "Durability",
+        "start": 23.737,
+        "end": 24.528
+      },
+      {
+        "text": "writes",
+        "start": 24.911,
+        "end": 25.357
+      },
+      {
+        "text": "every",
+        "start": 25.523,
+        "end": 25.791
+      },
+      {
+        "text": "change",
+        "start": 25.791,
+        "end": 26.314
+      },
+      {
+        "text": "to",
+        "start": 26.314,
+        "end": 26.441
+      },
+      {
+        "text": "a",
+        "start": 26.454,
+        "end": 26.531
+      },
+      {
+        "text": "Write-Ahead",
+        "start": 26.543,
+        "end": 27.232
+      },
+      {
+        "text": "Log",
+        "start": 27.232,
+        "end": 27.551
+      },
+      {
+        "text": "on",
+        "start": 27.551,
+        "end": 27.73
+      },
+      {
+        "text": "disk",
+        "start": 27.73,
+        "end": 28.15
+      },
+      {
+        "text": "before",
+        "start": 28.508,
+        "end": 28.967
+      },
+      {
+        "text": "saying",
+        "start": 28.967,
+        "end": 29.286
+      },
+      {
+        "text": "COMMIT",
+        "start": 29.286,
+        "end": 29.707
+      }
+    ],
+    "S05_B05": [
+      {
+        "text": "Of",
+        "start": 0.089,
+        "end": 0.191
+      },
+      {
+        "text": "course",
+        "start": 0.204,
+        "end": 0.74
+      },
+      {
+        "text": "engineering",
+        "start": 0.969,
+        "end": 1.658
+      },
+      {
+        "text": "is",
+        "start": 1.786,
+        "end": 1.9
+      },
+      {
+        "text": "all",
+        "start": 1.901,
+        "end": 2.066
+      },
+      {
+        "text": "tradeoffs",
+        "start": 2.066,
+        "end": 2.883
+      },
+      {
+        "text": "Every",
+        "start": 3.265,
+        "end": 3.52
+      },
+      {
+        "text": "extra",
+        "start": 3.52,
+        "end": 3.865
+      },
+      {
+        "text": "index",
+        "start": 3.878,
+        "end": 4.49
+      },
+      {
+        "text": "speeds",
+        "start": 4.643,
+        "end": 5.064
+      },
+      {
+        "text": "up",
+        "start": 5.064,
+        "end": 5.242
+      },
+      {
+        "text": "reads",
+        "start": 5.255,
+        "end": 5.804
+      },
+      {
+        "text": "but",
+        "start": 5.957,
+        "end": 6.11
+      },
+      {
+        "text": "slows",
+        "start": 6.122,
+        "end": 6.582
+      },
+      {
+        "text": "down",
+        "start": 6.594,
+        "end": 6.798
+      },
+      {
+        "text": "inserts",
+        "start": 6.798,
+        "end": 7.321
+      },
+      {
+        "text": "and",
+        "start": 7.334,
+        "end": 7.449
+      },
+      {
+        "text": "updates",
+        "start": 7.449,
+        "end": 7.934
+      },
+      {
+        "text": "because",
+        "start": 7.946,
+        "end": 8.24
+      },
+      {
+        "text": "the",
+        "start": 8.24,
+        "end": 8.329
+      },
+      {
+        "text": "tree",
+        "start": 8.329,
+        "end": 8.827
+      },
+      {
+        "text": "must",
+        "start": 9.005,
+        "end": 9.26
+      },
+      {
+        "text": "stay",
+        "start": 9.273,
+        "end": 9.49
+      },
+      {
+        "text": "balanced",
+        "start": 9.503,
+        "end": 10.179
+      },
+      {
+        "text": "And",
+        "start": 10.6,
+        "end": 10.753
+      },
+      {
+        "text": "stricter",
+        "start": 10.765,
+        "end": 11.263
+      },
+      {
+        "text": "isolation",
+        "start": 11.263,
+        "end": 11.952
+      },
+      {
+        "text": "prevents",
+        "start": 11.952,
+        "end": 12.436
+      },
+      {
+        "text": "subtle",
+        "start": 12.449,
+        "end": 12.946
+      },
+      {
+        "text": "race",
+        "start": 12.946,
+        "end": 13.253
+      },
+      {
+        "text": "conditions",
+        "start": 13.253,
+        "end": 14.005
+      },
+      {
+        "text": "at",
+        "start": 14.018,
+        "end": 14.094
+      },
+      {
+        "text": "the",
+        "start": 14.094,
+        "end": 14.196
+      },
+      {
+        "text": "cost",
+        "start": 14.209,
+        "end": 14.923
+      },
+      {
+        "text": "of",
+        "start": 15.153,
+        "end": 15.306
+      },
+      {
+        "text": "lower",
+        "start": 15.306,
+        "end": 15.651
+      },
+      {
+        "text": "concurrency",
+        "start": 15.651,
+        "end": 16.378
+      },
+      {
+        "text": "Good",
+        "start": 16.786,
+        "end": 17.003
+      },
+      {
+        "text": "database",
+        "start": 17.003,
+        "end": 17.615
+      },
+      {
+        "text": "design",
+        "start": 17.704,
+        "end": 18.189
+      },
+      {
+        "text": "balances",
+        "start": 18.189,
+        "end": 18.827
+      },
+      {
+        "text": "those",
+        "start": 18.839,
+        "end": 19.082
+      },
+      {
+        "text": "forces",
+        "start": 19.094,
+        "end": 19.821
+      },
+      {
+        "text": "deliberately",
+        "start": 19.834,
+        "end": 20.625
+      }
+    ],
+    "S06_B01": [
+      {
+        "text": "More",
+        "start": 0.089,
+        "end": 0.242
+      },
+      {
+        "text": "than",
+        "start": 0.255,
+        "end": 0.357
+      },
+      {
+        "text": "half",
+        "start": 0.357,
+        "end": 0.638
+      },
+      {
+        "text": "a",
+        "start": 0.638,
+        "end": 0.689
+      },
+      {
+        "text": "century",
+        "start": 0.702,
+        "end": 1.276
+      },
+      {
+        "text": "after",
+        "start": 1.288,
+        "end": 1.556
+      },
+      {
+        "text": "Codd's",
+        "start": 1.556,
+        "end": 1.901
+      },
+      {
+        "text": "paper",
+        "start": 1.901,
+        "end": 2.36
+      },
+      {
+        "text": "relational",
+        "start": 2.806,
+        "end": 3.278
+      },
+      {
+        "text": "databases",
+        "start": 3.278,
+        "end": 4.018
+      },
+      {
+        "text": "are",
+        "start": 4.298,
+        "end": 4.477
+      },
+      {
+        "text": "stronger",
+        "start": 4.49,
+        "end": 5.255
+      },
+      {
+        "text": "than",
+        "start": 5.255,
+        "end": 5.434
+      },
+      {
+        "text": "ever",
+        "start": 5.536,
+        "end": 5.944
+      },
+      {
+        "text": "PostgreSQL",
+        "start": 6.365,
+        "end": 7.385
+      },
+      {
+        "text": "and",
+        "start": 7.5,
+        "end": 7.615
+      },
+      {
+        "text": "MySQL",
+        "start": 7.628,
+        "end": 8.38
+      },
+      {
+        "text": "power",
+        "start": 8.38,
+        "end": 8.878
+      },
+      {
+        "text": "the",
+        "start": 8.89,
+        "end": 9.005
+      },
+      {
+        "text": "backbone",
+        "start": 9.005,
+        "end": 9.617
+      },
+      {
+        "text": "of",
+        "start": 9.617,
+        "end": 9.668
+      },
+      {
+        "text": "the",
+        "start": 9.668,
+        "end": 9.745
+      },
+      {
+        "text": "web",
+        "start": 9.758,
+        "end": 10.102
+      },
+      {
+        "text": "SQLite",
+        "start": 10.625,
+        "end": 11.339
+      },
+      {
+        "text": "quietly",
+        "start": 11.352,
+        "end": 11.952
+      },
+      {
+        "text": "runs",
+        "start": 11.952,
+        "end": 12.283
+      },
+      {
+        "text": "trillions",
+        "start": 12.296,
+        "end": 12.997
+      },
+      {
+        "text": "of",
+        "start": 12.997,
+        "end": 13.074
+      },
+      {
+        "text": "times",
+        "start": 13.074,
+        "end": 13.495
+      },
+      {
+        "text": "inside",
+        "start": 13.508,
+        "end": 14.184
+      },
+      {
+        "text": "phones",
+        "start": 14.184,
+        "end": 14.566
+      },
+      {
+        "text": "and",
+        "start": 14.566,
+        "end": 14.63
+      },
+      {
+        "text": "browsers",
+        "start": 14.643,
+        "end": 15.344
+      },
+      {
+        "text": "and",
+        "start": 15.714,
+        "end": 15.829
+      },
+      {
+        "text": "modern",
+        "start": 15.829,
+        "end": 16.212
+      },
+      {
+        "text": "systems",
+        "start": 16.212,
+        "end": 16.684
+      },
+      {
+        "text": "blend",
+        "start": 16.696,
+        "end": 17.092
+      },
+      {
+        "text": "SQL",
+        "start": 17.105,
+        "end": 17.589
+      },
+      {
+        "text": "seamlessly",
+        "start": 17.589,
+        "end": 18.291
+      },
+      {
+        "text": "with",
+        "start": 18.291,
+        "end": 18.418
+      },
+      {
+        "text": "JSON",
+        "start": 18.431,
+        "end": 19.056
+      },
+      {
+        "text": "distributed",
+        "start": 19.452,
+        "end": 20.013
+      },
+      {
+        "text": "consensus",
+        "start": 20.026,
+        "end": 20.906
+      },
+      {
+        "text": "and",
+        "start": 21.059,
+        "end": 21.429
+      },
+      {
+        "text": "AI",
+        "start": 21.582,
+        "end": 21.952
+      },
+      {
+        "text": "vector",
+        "start": 21.952,
+        "end": 22.334
+      },
+      {
+        "text": "search",
+        "start": 22.334,
+        "end": 22.87
+      }
+    ],
+    "S06_B02": [
+      {
+        "text": "Look",
+        "start": 0.102,
+        "end": 0.255
+      },
+      {
+        "text": "at",
+        "start": 0.255,
+        "end": 0.332
+      },
+      {
+        "text": "how",
+        "start": 0.332,
+        "end": 0.523
+      },
+      {
+        "text": "cleanly",
+        "start": 0.523,
+        "end": 1.008
+      },
+      {
+        "text": "the",
+        "start": 1.008,
+        "end": 1.122
+      },
+      {
+        "text": "four",
+        "start": 1.122,
+        "end": 1.48
+      },
+      {
+        "text": "pillars",
+        "start": 1.48,
+        "end": 1.9
+      },
+      {
+        "text": "fit",
+        "start": 1.901,
+        "end": 2.219
+      },
+      {
+        "text": "together",
+        "start": 2.232,
+        "end": 2.73
+      },
+      {
+        "text": "sets",
+        "start": 3.214,
+        "end": 3.763
+      },
+      {
+        "text": "and",
+        "start": 3.916,
+        "end": 4.056
+      },
+      {
+        "text": "keys",
+        "start": 4.056,
+        "end": 4.554
+      },
+      {
+        "text": "enforce",
+        "start": 4.554,
+        "end": 5.179
+      },
+      {
+        "text": "truth",
+        "start": 5.179,
+        "end": 5.727
+      },
+      {
+        "text": "normalization",
+        "start": 6.11,
+        "end": 6.939
+      },
+      {
+        "text": "eliminates",
+        "start": 6.952,
+        "end": 7.526
+      },
+      {
+        "text": "contradictions",
+        "start": 7.538,
+        "end": 8.38
+      },
+      {
+        "text": "relational",
+        "start": 8.673,
+        "end": 9.158
+      },
+      {
+        "text": "algebra",
+        "start": 9.158,
+        "end": 9.77
+      },
+      {
+        "text": "and",
+        "start": 9.911,
+        "end": 10
+      },
+      {
+        "text": "declarative",
+        "start": 10,
+        "end": 10.587
+      },
+      {
+        "text": "SQL",
+        "start": 10.587,
+        "end": 11.071
+      },
+      {
+        "text": "turn",
+        "start": 11.084,
+        "end": 11.365
+      },
+      {
+        "text": "questions",
+        "start": 11.378,
+        "end": 12.117
+      },
+      {
+        "text": "into",
+        "start": 12.321,
+        "end": 12.525
+      },
+      {
+        "text": "optimized",
+        "start": 12.538,
+        "end": 13.074
+      },
+      {
+        "text": "plans",
+        "start": 13.074,
+        "end": 13.661
+      },
+      {
+        "text": "and",
+        "start": 14.031,
+        "end": 14.171
+      },
+      {
+        "text": "B-trees",
+        "start": 14.184,
+        "end": 14.86
+      },
+      {
+        "text": "with",
+        "start": 14.86,
+        "end": 15.026
+      },
+      {
+        "text": "ACID",
+        "start": 15.038,
+        "end": 15.472
+      },
+      {
+        "text": "guarantees",
+        "start": 15.485,
+        "end": 16.033
+      },
+      {
+        "text": "deliver",
+        "start": 16.046,
+        "end": 16.454
+      },
+      {
+        "text": "both",
+        "start": 16.569,
+        "end": 16.926
+      },
+      {
+        "text": "blazing",
+        "start": 16.99,
+        "end": 17.513
+      },
+      {
+        "text": "speed",
+        "start": 17.513,
+        "end": 18.023
+      },
+      {
+        "text": "and",
+        "start": 18.202,
+        "end": 18.444
+      },
+      {
+        "text": "unbreakable",
+        "start": 18.52,
+        "end": 19.145
+      },
+      {
+        "text": "trust",
+        "start": 19.158,
+        "end": 19.707
+      }
+    ],
+    "S06_B03": [
+      {
+        "text": "Frameworks",
+        "start": 0.14,
+        "end": 0.791
+      },
+      {
+        "text": "and",
+        "start": 0.804,
+        "end": 0.867
+      },
+      {
+        "text": "trends",
+        "start": 0.867,
+        "end": 1.378
+      },
+      {
+        "text": "reinvent",
+        "start": 1.39,
+        "end": 1.926
+      },
+      {
+        "text": "themselves",
+        "start": 1.926,
+        "end": 2.691
+      },
+      {
+        "text": "every",
+        "start": 2.844,
+        "end": 3.112
+      },
+      {
+        "text": "few",
+        "start": 3.112,
+        "end": 3.367
+      },
+      {
+        "text": "years",
+        "start": 3.367,
+        "end": 3.954
+      },
+      {
+        "text": "Yet",
+        "start": 4.362,
+        "end": 4.541
+      },
+      {
+        "text": "a",
+        "start": 4.554,
+        "end": 4.617
+      },
+      {
+        "text": "clear",
+        "start": 4.617,
+        "end": 5.051
+      },
+      {
+        "text": "mathematical",
+        "start": 5.051,
+        "end": 5.778
+      },
+      {
+        "text": "model",
+        "start": 5.778,
+        "end": 6.199
+      },
+      {
+        "text": "simple",
+        "start": 6.645,
+        "end": 7.028
+      },
+      {
+        "text": "enough",
+        "start": 7.028,
+        "end": 7.27
+      },
+      {
+        "text": "to",
+        "start": 7.27,
+        "end": 7.372
+      },
+      {
+        "text": "teach",
+        "start": 7.372,
+        "end": 7.819
+      },
+      {
+        "text": "in",
+        "start": 7.934,
+        "end": 8.138
+      },
+      {
+        "text": "one",
+        "start": 8.15,
+        "end": 8.469
+      },
+      {
+        "text": "video",
+        "start": 8.469,
+        "end": 9.094
+      },
+      {
+        "text": "strong",
+        "start": 9.592,
+        "end": 10.038
+      },
+      {
+        "text": "enough",
+        "start": 10.038,
+        "end": 10.357
+      },
+      {
+        "text": "to",
+        "start": 10.37,
+        "end": 10.472
+      },
+      {
+        "text": "run",
+        "start": 10.485,
+        "end": 10.804
+      },
+      {
+        "text": "the",
+        "start": 10.804,
+        "end": 10.88
+      },
+      {
+        "text": "global",
+        "start": 10.88,
+        "end": 11.263
+      },
+      {
+        "text": "economy",
+        "start": 11.263,
+        "end": 11.811
+      },
+      {
+        "text": "still",
+        "start": 12.207,
+        "end": 12.487
+      },
+      {
+        "text": "sits",
+        "start": 12.5,
+        "end": 12.806
+      },
+      {
+        "text": "right",
+        "start": 12.819,
+        "end": 13.176
+      },
+      {
+        "text": "at",
+        "start": 13.189,
+        "end": 13.265
+      },
+      {
+        "text": "the",
+        "start": 13.265,
+        "end": 13.342
+      },
+      {
+        "text": "heart",
+        "start": 13.342,
+        "end": 13.61
+      },
+      {
+        "text": "of",
+        "start": 13.622,
+        "end": 13.686
+      },
+      {
+        "text": "software",
+        "start": 13.686,
+        "end": 14.426
+      },
+      {
+        "text": "That",
+        "start": 14.834,
+        "end": 14.949
+      },
+      {
+        "text": "is",
+        "start": 14.962,
+        "end": 15.051
+      },
+      {
+        "text": "the",
+        "start": 15.064,
+        "end": 15.179
+      },
+      {
+        "text": "quiet",
+        "start": 15.191,
+        "end": 15.676
+      },
+      {
+        "text": "genius",
+        "start": 15.689,
+        "end": 16.48
+      },
+      {
+        "text": "of",
+        "start": 16.594,
+        "end": 16.696
+      },
+      {
+        "text": "the",
+        "start": 16.696,
+        "end": 16.773
+      },
+      {
+        "text": "relational",
+        "start": 16.773,
+        "end": 17.232
+      },
+      {
+        "text": "database",
+        "start": 17.232,
+        "end": 17.959
+      }
+    ]
+  }
+}

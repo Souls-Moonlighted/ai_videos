@@ -7,10 +7,12 @@
     "studio": "remotion studio",
     "typecheck": "tsc --noEmit",
     "audio:bell-labs": "tsx scripts/generate-bell-labs-audio.ts",
+    "audio:relational-database": "tsx scripts/generate-relational-db-audio.ts",
     "srt": "tsx scripts/generate-srt.ts",
     "render:bell-labs": "remotion render src/index.ts BellLabs output/bell_labs.mp4",
     "render:turing-machine": "remotion render src/index.ts TuringMachine output/turing_machine.mp4",
-    "render:all": "npm run render:bell-labs && npm run render:turing-machine"
+    "render:relational-database": "remotion render src/index.ts RelationalDatabase output/relational_database.mp4",
+    "render:all": "npm run render:bell-labs && npm run render:turing-machine && npm run render:relational-database"
   },
   "dependencies": {
     "@remotion/cli": "^4.0.0",
@@ -19,6 +21,7 @@
     "remotion": "^4.0.0"
   },
   "devDependencies": {
+    "@andresaya/edge-tts": "^1.9.2",
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
     "tsx": "^4.19.0",
